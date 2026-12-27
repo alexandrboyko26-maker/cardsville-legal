@@ -1,0 +1,54 @@
+# Gebruiksvoorwaarden
+> Laatst bijgewerkt: 27 december 2026
+Deze gebruiksvoorwaarden (de “Voorwaarden”) gelden voor de app Cardsville voor iPhone (de “App”), aangeboden door Oleksandr Boiko, een onafhankelijke ontwikkelaar (“wij”, “ons”). Door de App te gebruiken ga je akkoord met deze Voorwaarden en met de [standaardlicentieovereenkomst van Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), die ook van toepassing is. Ga je niet akkoord, gebruik de App dan niet.
+## 1. Wat de App is
+Cardsville is een kaartspel om plezier te hebben en te leren: Hearts, Spades en Euchre tegen computertegenstanders. Er zijn geen inzetten, geen munten en geen prijzen met echte waarde, en niets in de App kan worden uitbetaald.
+De coach, de analyses van rondes en de cijfers over je vaardigheid zijn schattingen die je helpen te leren.
+## 2. Wie hem mag gebruiken
+Je moet minstens 13 jaar zijn, of ouder als de wet van je land een hogere leeftijd stelt om zelf akkoord te gaan met zulke voorwaarden. Ben je minderjarig, vraag dan een ouder of voogd om deze Voorwaarden te lezen en aankopen goed te keuren.
+## 3. Licentie
+We geven je een persoonlijke, niet-exclusieve, niet-overdraagbare, herroepbare licentie om de App te gebruiken op Apple-apparaten die je bezit of beheert, voor eigen niet-commercieel gebruik, volgens deze Voorwaarden en de regels van de App Store.
+## 4. Je profiel en voortgang
+- Je kunt als gast spelen of inloggen met Apple. Kies een naam die niet beledigend of misleidend is.
+- Je voortgang staat op je iPhone. Als je inlogt, wordt een kopie bewaard in je eigen iCloud. Speel je als gast en verwijder je de App, dan kan je voortgang verloren gaan.
+- Je kunt alles wissen via Instellingen → Je gegevens. Dit kan niet ongedaan worden gemaakt.
+## 5. Sterren en andere spelitems
+Sterren, prijzen, tafels, kaartruggen, randen en andere items horen bij het spel en zijn geen eigendom. Sterren verdien je alleen door te spelen en worden nooit verkocht. Items hebben geen geldwaarde en kunnen niet worden verkocht, geruild of overgedragen. Een saldo dat door een fout is veranderd, mogen we corrigeren.
+## 6. Cardsville Plus
+Plus is niet verplicht. Alle 3 spellen, de coach bij de training, de lessen en de hele Reis blijven gratis. Wat Plus toevoegt, bijvoorbeeld geen advertenties en elke ronde opnieuw, zie je op het Plus-scherm voordat je koopt.
+- **Opties:** maand- en jaarabonnementen die automatisch worden verlengd, en een eenmalige aankoop genaamd Voor altijd. De prijs in jouw valuta zie je voordat je bevestigt.
+- **De betaling** wordt van je Apple Account afgeschreven als je de aankoop bevestigt, of als een gratis proefperiode eindigt.
+- **Gratis proefperiode:** nieuwe abonnees krijgen mogelijk 7 dagen gratis bij het jaarabonnement. Zeg je niet minstens 24 uur voor het einde op, dan wordt het een betaald jaarabonnement. Apple bepaalt wie in aanmerking komt, meestal één keer per persoon.
+- **Verlenging:** een abonnement wordt voor dezelfde periode verlengd, tenzij je automatische verlenging minstens 24 uur voor het einde van de lopende periode uitzet.
+- **Opzeggen:** iPhone-instellingen → je naam → Abonnementen. Plus blijft actief tot het einde van de betaalde periode. De App verwijderen zegt een abonnement niet op.
+- **Prijswijzigingen:** Apple laat het je vooraf weten en vraagt om toestemming waar de wet dat vereist.
+- **Voor altijd** is één betaling zonder verlenging. Je hebt Plus zolang de App beschikbaar is. Heb je al een abonnement, zeg dat dan zelf op, want Voor altijd kopen beëindigt het niet.
+- **Herstellen:** gebruik Herstel aankopen in Instellingen op een ander apparaat met hetzelfde Apple Account.
+## 7. Terugbetaling en herroeping
+Betalingen en terugbetalingen worden afgehandeld door Apple via [reportaproblem.apple.com](https://reportaproblem.apple.com). Woon je in de EU, het VK of een andere plek met een wettelijk herroepingsrecht, dan behoud je dat recht voor zover je wet het geeft.
+## 8. Advertenties
+Zonder Plus toont de App na je eerste 3 dagen korte advertenties tussen spellen. Ze komen van Google AdMob; zie het [privacybeleid](privacy.html). We hebben geen invloed op de producten of sites in advertenties.
+## 9. Tegenstanders en divisies
+In deze versie is elke tegenstander een computerspeler, net als de andere namen in de weekdivisies. Voor hen gelden dezelfde regels als voor jou. Spelen met andere mensen staat gepland; vroege toegang aanvragen is gratis en garandeert geen datum. We werken deze Voorwaarden bij als het zover is.
+## 10. Eerlijk spel
+Doe dit alsjeblieft niet:
+- fouten, automatisering of aangepaste versies van de App gebruiken voor een voordeel;
+- Plus of spelitems proberen te krijgen op manieren die de App niet biedt;
+- de App verstoren of aan reverse engineering onderwerpen, behalve waar de wet dat toestaat.
+## 11. Rechten op de App
+De App, het ontwerp, de code, de beelden, de geluiden en de naam zijn van Oleksandr Boiko of van degenen die ons een licentie gaven, en zijn wettelijk beschermd. De regels van Hearts, Spades en Euchre zijn traditioneel en van iedereen.
+## 12. Andere diensten
+Aankopen, inloggen en iCloud worden geleverd door Apple, advertenties door Google. Daarvoor gelden hun eigen voorwaarden, en we zijn niet verantwoordelijk voor diensten die we niet zelf beheren.
+## 13. Wijzigingen in de App
+We kunnen functies toevoegen, wijzigen of verwijderen. De kern van wat je hebt betaald nemen we tijdens een betaalde periode niet weg, behalve als de wet of veiligheid dat vereist. Als we de App ooit stoppen, proberen we het je minstens 30 dagen van tevoren te laten weten.
+## 14. Garantie en aansprakelijkheid
+De App wordt geleverd “zoals hij is” en “zoals beschikbaar”. We doen ons best om hem goed te laten werken, maar kunnen niet beloven dat hij altijd beschikbaar of foutloos is, of dat voortgang nooit verloren gaat.
+Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor indirecte schade of gevolgschade, of voor verlies van gegevens of spelitems. Niets in deze Voorwaarden beperkt rechten die het consumentenrecht je geeft en die niet beperkt kunnen worden.
+## 15. Stoppen met gebruik
+Je kunt altijd stoppen met de App. We kunnen je licentie beëindigen als je deze Voorwaarden ernstig of herhaaldelijk schendt.
+## 16. Toepasselijk recht
+Op deze Voorwaarden is het recht van Oekraïne van toepassing. Ben je consument, dan behoud je ook de bescherming van de dwingende wetten van het land waar je woont.
+## 17. Wijzigingen in deze Voorwaarden
+We kunnen deze Voorwaarden bijwerken. De datum bovenaan toont de laatste versie; belangrijke wijzigingen kondigen we aan in de App. Ben je het niet eens met een wijziging, dan kun je stoppen met de App en je abonnement opzeggen.
+## 18. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

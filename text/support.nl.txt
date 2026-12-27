@@ -1,0 +1,23 @@
+# Hulp en feedback
+> We antwoorden meestal binnen 1-2 dagen.
+== Neem contact op
+Een fout gevonden of een idee? Schrijf ons en vermeld je iPhone-model en iOS-versie.
+!! Schrijf ons | mailto:boiko.cooperation@gmail.com?subject=Cardsville%20support
+Of rechtstreeks: [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
+== Vragen
+? Hoe zeg ik Plus op?
+Open op je iPhone **Instellingen → je naam → Abonnementen → Cardsville** en tik op Annuleer. Doe dit minstens 24 uur voor de verlenging. Plus blijft actief tot het einde van de betaalde periode. Bij Voor altijd valt er niets op te zeggen.
+? Ik heb betaald, maar Plus staat niet aan
+Open in het spel **Instellingen → Herstel aankopen**, met hetzelfde Apple Account waarmee je hebt betaald. Helpt dat niet, schrijf ons dan met de aankoopdatum.
+? Hoe krijg ik mijn geld terug?
+Aankopen lopen via Apple, dus Apple behandelt terugbetalingen op [reportaproblem.apple.com](https://reportaproblem.apple.com).
+? Gaat mijn voortgang mee naar een nieuwe iPhone?
+Ja, als je op beide inlogt met Apple. Je voortgang wordt bewaard in je eigen iCloud. Zie je hem niet, controleer dan of iCloud Drive aanstaat in de iPhone-instellingen en of beide telefoons hetzelfde Apple Account gebruiken. Je avatarfoto en instellingen blijven op de oude telefoon.
+? Waarom zie ik advertenties, en hoe zet ik ze uit?
+Korte advertenties tussen spellen houden Cardsville gratis. De eerste 3 dagen zijn er geen, en met Plus ook niet.
+? Zijn mijn tegenstanders echte mensen?
+Nog niet. In deze versie zijn alle tegenstanders computerspelers. Aan tafels met echte mensen wordt gewerkt - vraag vroege toegang aan in het tabblad Spelen.
+? Kan ik sterren kopen?
+Nee. Sterren verdien je alleen door te spelen.
+? Hoe verwijder ik mijn account?
+Open in het spel **Instellingen → Je gegevens → Verwijder account**. Dit wist je profiel en voortgang van de iPhone en uit je iCloud, en kan niet ongedaan worden gemaakt. Een abonnement wordt hiermee niet opgezegd, dus zeg Plus apart op.

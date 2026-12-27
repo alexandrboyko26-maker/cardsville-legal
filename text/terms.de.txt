@@ -1,0 +1,54 @@
+# Nutzungsbedingungen
+> Zuletzt aktualisiert: 27. Dezember 2026
+Diese Nutzungsbedingungen (die „Bedingungen“) gelten für die App Cardsville für iPhone (die „App“), angeboten von Oleksandr Boiko, einem unabhängigen Entwickler („wir“, „uns“). Mit der Nutzung der App stimmen Sie diesen Bedingungen und der ebenfalls geltenden [Standard-Lizenzvereinbarung von Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App bitte nicht.
+## 1. Was die App ist
+Cardsville ist ein Kartenspiel zum Spaß und zum Lernen: Hearts, Spades und Euchre gegen Computergegner. Es gibt keine Einsätze, keine Münzen und keine Preise von realem Wert, und nichts in der App lässt sich auszahlen.
+Der Coach, die Analysen der Runden und die Zahlen zum Können sind Schätzungen, die Ihnen beim Lernen helfen sollen.
+## 2. Wer sie nutzen darf
+Sie müssen mindestens 13 Jahre alt sein, oder älter, wenn das Recht Ihres Landes für die eigenständige Zustimmung ein höheres Alter verlangt. Sind Sie minderjährig, bitten Sie einen Elternteil oder Vormund, diese Bedingungen zu lesen und Käufe zu genehmigen.
+## 3. Lizenz
+Wir geben Ihnen eine persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz, die App auf Apple-Geräten, die Ihnen gehören oder die Sie kontrollieren, für eigene nicht kommerzielle Zwecke nach diesen Bedingungen und den Regeln des App Store zu nutzen.
+## 4. Ihr Profil und Ihr Fortschritt
+- Sie können als Gast spielen oder sich mit Apple anmelden. Wählen Sie einen Namen, der weder beleidigend noch irreführend ist.
+- Ihr Fortschritt wird auf Ihrem iPhone gespeichert. Wenn Sie sich anmelden, liegt eine Kopie in Ihrer eigenen iCloud. Spielen Sie als Gast und löschen die App, kann Ihr Fortschritt verloren gehen.
+- Unter Einstellungen → Deine Daten können Sie alles löschen. Das lässt sich nicht rückgängig machen.
+## 5. Sterne und andere Spielinhalte
+Sterne, Auszeichnungen, Tische, Kartenrücken, Rahmen und andere Inhalte sind Teil des Spiels und kein Eigentum. Sterne gibt es nur fürs Spielen, sie werden nie verkauft. Inhalte haben keinen Geldwert und können nicht verkauft, getauscht oder weitergegeben werden. Einen durch einen Fehler veränderten Stand dürfen wir korrigieren.
+## 6. Cardsville Plus
+Plus ist freiwillig. Alle 3 Spiele, der Coach im Training, die Lektionen und die ganze Reise bleiben kostenlos. Was Plus hinzufügt, zum Beispiel keine Werbung und jede Runde noch einmal, sehen Sie vor dem Kauf auf dem Plus-Bildschirm.
+- **Angebote:** Monats- und Jahresabos, die sich automatisch verlängern, und ein einmaliger Kauf namens Für immer. Der Preis in Ihrer Währung wird vor der Bestätigung angezeigt.
+- **Die Zahlung** wird Ihrem Apple Account belastet, wenn Sie den Kauf bestätigen oder wenn ein kostenloser Probezeitraum endet.
+- **Kostenlos testen:** Neue Abonnenten erhalten beim Jahresabo möglicherweise 7 Tage kostenlos. Kündigen Sie nicht mindestens 24 Stunden vor Ende, wird daraus ein bezahltes Jahresabo. Apple entscheidet, wer berechtigt ist, in der Regel einmal pro Person.
+- **Verlängerung:** Ein Abo verlängert sich um denselben Zeitraum, wenn Sie die automatische Verlängerung nicht mindestens 24 Stunden vor Ablauf ausschalten.
+- **Kündigung:** iPhone-Einstellungen → Ihr Name → Abonnements. Plus bleibt bis zum Ende des bezahlten Zeitraums aktiv. Das Löschen der App kündigt kein Abo.
+- **Preisänderungen:** Apple informiert Sie vorher und bittet, wo das Gesetz es verlangt, um Zustimmung.
+- **Für immer** ist eine einmalige Zahlung ohne Verlängerung. Sie erhalten Plus, solange die App verfügbar ist. Haben Sie bereits ein Abo, kündigen Sie es selbst, denn der Kauf von Für immer beendet es nicht.
+- **Wiederherstellen:** Nutzen Sie Käufe wiederherstellen in den Einstellungen auf einem anderen Gerät mit demselben Apple Account.
+## 7. Erstattung und Widerruf
+Zahlungen und Erstattungen wickelt Apple unter [reportaproblem.apple.com](https://reportaproblem.apple.com) ab. Leben Sie in der EU, im Vereinigten Königreich oder an einem anderen Ort mit gesetzlichem Widerrufsrecht, behalten Sie dieses Recht, soweit Ihr Gesetz es vorsieht.
+## 8. Werbung
+Ohne Plus zeigt die App nach Ihren ersten 3 Tagen kurze Werbung zwischen den Partien. Sie kommt von Google AdMob; siehe [Datenschutzerklärung](privacy.html). Auf die beworbenen Produkte und Seiten haben wir keinen Einfluss.
+## 9. Gegner und Ligen
+In dieser Version sind alle Gegner Computerspieler, ebenso die anderen Namen in den Wochenligen. Für sie gelten dieselben Regeln wie für Sie. Das Spielen mit anderen Menschen ist geplant; die Teilnahme am Early Access ist kostenlos und garantiert keinen Termin. Wir aktualisieren diese Bedingungen, wenn es so weit ist.
+## 10. Faires Spiel
+Bitte unterlassen Sie es:
+- Fehler, Automatisierung oder veränderte Versionen der App für einen Vorteil zu nutzen;
+- Plus oder Spielinhalte auf Wegen zu beschaffen, die die App nicht anbietet;
+- die App zu stören oder zurückzuentwickeln, außer wo das Gesetz es erlaubt.
+## 11. Rechte an der App
+Die App, ihr Design, Code, ihre Bilder, Töne und ihr Name gehören Oleksandr Boiko oder denen, die uns Lizenzen erteilt haben, und sind gesetzlich geschützt. Die Regeln von Hearts, Spades und Euchre sind überliefert und gehören allen.
+## 12. Andere Dienste
+Käufe, Anmeldung und iCloud stellt Apple bereit, Werbung stellt Google bereit. Dafür gelten deren eigene Bedingungen, und wir sind nicht verantwortlich für Dienste, die wir nicht betreiben.
+## 13. Änderungen an der App
+Wir können Funktionen hinzufügen, ändern oder entfernen. Den Kern dessen, was Sie bezahlt haben, nehmen wir während eines bezahlten Zeitraums nicht weg, außer Gesetz oder Sicherheit verlangen es. Sollten wir die App einmal einstellen, versuchen wir, Sie mindestens 30 Tage vorher zu informieren.
+## 14. Gewährleistung und Haftung
+Die App wird „wie besehen“ und „wie verfügbar“ bereitgestellt. Wir sorgen dafür, dass sie gut läuft, können aber nicht versprechen, dass sie immer verfügbar oder fehlerfrei ist oder dass Fortschritt nie verloren geht.
+Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden oder Folgeschäden oder für den Verlust von Daten oder Spielinhalten. Nichts in diesen Bedingungen beschränkt Rechte, die Ihnen das Verbraucherrecht gibt und die nicht beschränkt werden können.
+## 15. Ende der Nutzung
+Sie können die Nutzung der App jederzeit beenden. Wir können Ihre Lizenz beenden, wenn Sie schwer oder wiederholt gegen diese Bedingungen verstoßen.
+## 16. Anwendbares Recht
+Diese Bedingungen unterliegen dem Recht der Ukraine. Sind Sie Verbraucher, behalten Sie außerdem den Schutz der zwingenden Gesetze des Landes, in dem Sie leben.
+## 17. Änderungen dieser Bedingungen
+Wir können diese Bedingungen aktualisieren. Das Datum oben zeigt die neueste Fassung; wichtige Änderungen kündigen wir in der App an. Sind Sie mit einer Änderung nicht einverstanden, können Sie die Nutzung beenden und Ihr Abo kündigen.
+## 18. Kontakt
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

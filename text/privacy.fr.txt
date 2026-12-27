@@ -1,0 +1,50 @@
+# Politique de confidentialité
+> Dernière mise à jour : 27 décembre 2026
+Cette politique de confidentialité explique comment l'app Cardsville pour iPhone (l'« App »), proposée par Oleksandr Boiko, développeur indépendant (« nous »), traite les informations. Oleksandr Boiko est responsable du traitement de ces informations.
+**En bref :** votre jeu reste sur votre iPhone et, si vous vous connectez, dans votre propre iCloud. Nous n'avons aucun serveur qui le reçoit, nous ne vendons pas de données et nous n'utilisons aucun outil d'analyse ou de suivi à nous. Le seul tiers susceptible de recueillir des données de l'appareil est le service publicitaire Google AdMob, et seulement si vous jouez sans Plus.
+## 1. Ce qui reste sur votre iPhone
+- **Progression** - étoiles, niveau, Voyage, leçons, récompenses, votre collection, statistiques et parties passées.
+- **Profil** - le nom que vous choisissez, votre avatar, son cadre et sa couleur. Si vous utilisez votre propre photo, elle est vérifiée et recadrée sur l'iPhone, conservée uniquement là et jamais envoyée, pas même dans iCloud.
+- **Réglages** - langue, son, apparence de la table, coach et rappels.
+Nous ne recevons rien de tout cela. Votre iPhone peut inclure les données de l'App dans vos propres sauvegardes.
+## 2. Se connecter avec Apple et iCloud
+La connexion est facultative ; vous pouvez jouer en invité. Si vous vous connectez avec Apple, l'App reçoit un identifiant anonyme et, si vous l'acceptez, votre nom, dont elle utilise le prénom pour votre profil. Nous ne demandons pas votre adresse e-mail.
+Tant que vous êtes connecté, votre profil, votre progression, votre collection, vos parties passées et les messages de l'App sont aussi copiés par Apple dans votre propre compte iCloud, pour les retrouver sur un autre iPhone. Nous ne pouvons pas ouvrir cette copie. Vos réglages, une partie en pause et la photo de votre avatar ne sont pas copiés. Pour arrêter la copie, déconnectez-vous dans Réglages → Tes données → Se déconnecter.
+## 3. Achats
+Cardsville Plus est vendu par le système d'achats intégrés d'Apple. Apple traite le paiement ; nous ne voyons jamais vos données de carte ou de banque. L'App reçoit seulement la confirmation de ce qui a été acheté et de son état.
+## 4. Publicités si vous jouez sans Plus
+Après les 3 premiers jours, l'App affiche de courtes publicités entre les parties. Elles sont diffusées par Google AdMob, fourni par Google Ireland Limited et Google LLC. Pour afficher les publicités, limiter leur fréquence, les mesurer et empêcher la fraude, Google peut recueillir :
+- des informations sur l'appareil, comme le modèle, la version d'iOS et la langue, ainsi que des identifiants d'appareil ou publicitaires ;
+- votre adresse IP et la position approximative qui en découle ;
+- vos interactions avec les publicités et des données techniques sur le fonctionnement du service.
+Vos choix :
+- L'identifiant publicitaire (IDFA) n'est utilisé que si vous autorisez le suivi quand iOS le demande. Si vous refusez, les publicités restent, mais sont moins adaptées. Vous pouvez changer cela dans les Réglages de l'iPhone → Confidentialité et sécurité → Suivi.
+- Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google vous demande votre choix avant toute demande de publicité. Vous pouvez le modifier plus tard dans Réglages → Choix des pubs.
+- Avec Cardsville Plus, il n'y a pas de publicité et l'App n'en demande aucune.
+La façon dont Google utilise les données est expliquée sur [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+## 5. Rappels
+Si vous autorisez les notifications, l'App programme des rappels sur votre iPhone, par exemple pour une partie en pause ou un nouvel invité de la semaine. Rien ne nous est envoyé. Vous pouvez les désactiver dans Réglages → Rappels ou dans les Réglages de l'iPhone.
+## 6. Appareil photo et photos
+L'App n'utilise l'appareil photo ou la photothèque que lorsque vous choisissez une photo pour votre avatar. Seule l'image choisie est utilisée, et elle reste sur votre iPhone.
+## 7. E-mails au support
+Si vous nous écrivez, nous recevons votre adresse e-mail et ce que vous envoyez. Nous l'utilisons seulement pour vous répondre et ne le gardons pas plus de 24 mois.
+## 8. Pourquoi les informations sont utilisées (bases légales)
+- Fournir le jeu demandé, garder votre progression et livrer les achats - exécution d'un contrat.
+- Afficher des publicités personnalisées et utiliser l'identifiant publicitaire - uniquement avec votre consentement, que vous pouvez retirer à tout moment.
+- Répondre aux demandes d'aide et maintenir l'App et sa version gratuite - nos intérêts légitimes.
+## 9. Partage
+Nous ne vendons ni ne louons vos informations contre de l'argent. Elles ne parviennent à d'autres que comme décrit ci-dessus : Apple (connexion, iCloud, achats) et Google (publicités sans Plus). Ces sociétés peuvent traiter des données dans d'autres pays selon leurs propres garanties et politiques de confidentialité.
+Certaines lois, par exemple en Californie, considèrent la publicité personnalisée comme un « partage » d'informations personnelles. Vous pouvez vous y opposer en refusant le suivi quand iOS le demande, en le désactivant dans les Réglages de l'iPhone ou en utilisant Plus. Cela ne change rien à la façon dont nous vous traitons.
+## 10. Enfants
+L'App ne s'adresse pas aux enfants de moins de 13 ans, ni à ceux qui n'ont pas l'âge de consentir à l'utilisation des données dans leur pays (jusqu'à 16 ans dans l'UE). Nous ne recueillons pas sciemment d'informations les concernant. Si vous pensez qu'un enfant nous a envoyé des informations, écrivez-nous et nous les supprimerons.
+## 11. Conservation et suppression de vos données
+Les données sur votre iPhone restent jusqu'à ce que vous les supprimiez. Réglages → Tes données → Supprimer le compte (ou Supprimer mes données, si vous jouez en invité) efface votre profil et votre progression de l'iPhone et, si vous êtes connecté, de votre iCloud. Supprimer l'App retire ses données de l'iPhone, mais pas la copie dans votre iCloud : utilisez d'abord Supprimer le compte si vous voulez effacer les deux.
+Pour dissocier aussi Apple : Réglages de l'iPhone → votre nom → Se connecter avec Apple. Les achats restent liés à votre compte Apple et peuvent être restaurés. Pour les données détenues par Google, utilisez les outils de confidentialité de Google.
+## 12. Sécurité
+Vos données de jeu sont conservées dans l'espace protégé de l'App et dans votre iCloud, et les connexions à Apple et Google sont chiffrées. Aucune méthode n'est parfaitement sûre, c'est pourquoi nous limitons les données au strict minimum.
+## 13. Vos droits
+Selon votre lieu de résidence, vous pouvez avoir le droit d'accéder à vos données, de les corriger, de les supprimer ou de les exporter, de vous opposer à leur utilisation ou de la limiter, et de retirer votre consentement. Comme presque tout reste sur votre iPhone, vous pouvez faire l'essentiel dans l'App. Pour le reste, écrivez-nous. Vous pouvez aussi déposer une réclamation auprès de l'autorité de protection des données de votre pays.
+## 14. Modifications
+Nous pouvons mettre à jour cette politique, par exemple lorsque le jeu avec d'autres personnes sera disponible. La date en haut indique la dernière version ; les changements importants seront annoncés dans l'App.
+## 15. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

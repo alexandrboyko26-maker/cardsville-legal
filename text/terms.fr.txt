@@ -1,0 +1,54 @@
+# Conditions d'utilisation
+> Dernière mise à jour : 27 décembre 2026
+Ces conditions d'utilisation (les « Conditions ») s'appliquent à l'app Cardsville pour iPhone (l'« App »), proposée par Oleksandr Boiko, développeur indépendant (« nous »). En utilisant l'App, vous acceptez ces Conditions ainsi que le [contrat de licence standard d'Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), qui s'applique également. Si vous n'êtes pas d'accord, veuillez ne pas utiliser l'App.
+## 1. Ce qu'est l'App
+Cardsville est un jeu de cartes pour s'amuser et apprendre : Hearts, Spades et Euchre contre des adversaires joués par l'ordinateur. Il n'y a ni mises, ni pièces, ni prix ayant une valeur réelle, et rien dans l'App ne peut être converti en argent.
+Le coach, les analyses des donnes et les chiffres de niveau sont des estimations destinées à vous aider à apprendre.
+## 2. Qui peut l'utiliser
+Vous devez avoir au moins 13 ans, ou plus si la loi de votre pays fixe un âge supérieur pour accepter seul de telles conditions. Si vous êtes mineur, demandez à un parent ou tuteur de lire ces Conditions et d'approuver les achats.
+## 3. Licence
+Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour utiliser l'App sur les appareils Apple que vous possédez ou contrôlez, à des fins non commerciales, selon ces Conditions et les règles de l'App Store.
+## 4. Votre profil et votre progression
+- Vous pouvez jouer en invité ou vous connecter avec Apple. Choisissez un nom qui ne soit ni offensant ni trompeur.
+- Votre progression est enregistrée sur votre iPhone. Si vous vous connectez, une copie est conservée dans votre propre iCloud. Si vous jouez en invité et supprimez l'App, votre progression peut être perdue.
+- Vous pouvez tout effacer dans Réglages → Tes données. C'est définitif.
+## 5. Étoiles et autres éléments du jeu
+Les étoiles, récompenses, tables, dos de cartes, cadres et autres éléments font partie du jeu et ne sont pas une propriété. Les étoiles se gagnent uniquement en jouant et ne sont jamais vendues. Ces éléments n'ont aucune valeur monétaire et ne peuvent être ni vendus, ni échangés, ni cédés. Nous pouvons corriger un solde modifié par une erreur.
+## 6. Cardsville Plus
+Plus est facultatif. Les 3 jeux, le coach à l'entraînement, les leçons et tout le Voyage restent gratuits. Ce que Plus ajoute, par exemple l'absence de publicité et la possibilité de rejouer n'importe quelle donne, est indiqué sur l'écran Plus avant l'achat.
+- **Formules :** abonnements mensuel et annuel à renouvellement automatique, et un achat unique appelé À vie. Le prix dans votre devise s'affiche avant la confirmation.
+- **Le paiement** est débité de votre compte Apple à la confirmation de l'achat ou à la fin d'un essai gratuit.
+- **Essai gratuit :** les nouveaux abonnés peuvent obtenir 7 jours gratuits avec la formule annuelle. Sans résiliation au moins 24 heures avant la fin de l'essai, il devient un abonnement annuel payant. Apple décide qui y a droit, en général une fois par personne.
+- **Renouvellement :** un abonnement est renouvelé pour la même durée sauf si vous désactivez le renouvellement automatique au moins 24 heures avant la fin de la période en cours.
+- **Résiliation :** Réglages de l'iPhone → votre nom → Abonnements. Plus reste actif jusqu'à la fin de la période payée. Supprimer l'App ne résilie pas un abonnement.
+- **Changements de prix :** Apple vous prévient d'abord et, lorsque la loi l'exige, demande votre accord.
+- **À vie** est un paiement unique sans renouvellement. Il vous donne Plus tant que l'App est disponible. Si vous avez déjà un abonnement, résiliez-le vous-même : l'achat de À vie n'y met pas fin.
+- **Restauration :** utilisez Restaurer les achats dans les Réglages sur un autre appareil avec le même compte Apple.
+## 7. Remboursements et rétractation
+Les paiements et remboursements sont gérés par Apple sur [reportaproblem.apple.com](https://reportaproblem.apple.com). Si vous vivez dans l'UE, au Royaume-Uni ou ailleurs avec un droit légal de rétractation, vous conservez ce droit dans la mesure prévue par votre loi.
+## 8. Publicités
+Sans Plus, l'App affiche de courtes publicités entre les parties après vos 3 premiers jours. Elles viennent de Google AdMob ; consultez la [politique de confidentialité](privacy.html). Nous ne contrôlons pas les produits ou sites présentés dans les publicités.
+## 9. Adversaires et ligues
+Dans cette version, chaque adversaire est joué par l'ordinateur, tout comme les autres noms des ligues hebdomadaires. Ils suivent les mêmes règles que vous. Le jeu avec d'autres personnes est prévu ; rejoindre l'accès anticipé est gratuit et ne garantit aucune date. Nous mettrons ces Conditions à jour à son arrivée.
+## 10. Jeu loyal
+Veuillez ne pas :
+- utiliser des bugs, de l'automatisation ou des versions modifiées de l'App pour obtenir un avantage ;
+- essayer d'obtenir Plus ou des éléments du jeu par des moyens que l'App ne propose pas ;
+- perturber l'App ou en faire l'ingénierie inverse, sauf lorsque la loi l'autorise.
+## 11. Droits sur l'App
+L'App, son design, son code, ses illustrations, ses sons et son nom appartiennent à Oleksandr Boiko ou à ceux qui nous en ont accordé la licence, et sont protégés par la loi. Les règles de Hearts, Spades et Euchre sont traditionnelles et appartiennent à tous.
+## 12. Autres services
+Les achats, la connexion et iCloud sont fournis par Apple, les publicités par Google. Leurs propres conditions s'y appliquent, et nous ne sommes pas responsables des services que nous n'exploitons pas.
+## 13. Évolutions de l'App
+Nous pouvons ajouter, modifier ou retirer des fonctions. Nous ne retirerons pas l'essentiel de ce que vous avez payé pendant une période payée, sauf si la loi ou la sécurité l'exige. Si nous devions fermer l'App, nous essaierions de vous prévenir au moins 30 jours avant.
+## 14. Garantie et responsabilité
+L'App est fournie « telle quelle » et « selon disponibilité ». Nous veillons à son bon fonctionnement, mais ne pouvons pas promettre qu'elle sera toujours disponible ou sans erreur, ni que la progression ne sera jamais perdue.
+Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages indirects, ni de la perte de données ou d'éléments du jeu. Rien dans ces Conditions ne limite les droits que la loi accorde aux consommateurs et qui ne peuvent être limités.
+## 15. Fin de l'utilisation
+Vous pouvez cesser d'utiliser l'App à tout moment. Nous pouvons mettre fin à votre licence en cas de violation grave ou répétée de ces Conditions.
+## 16. Droit applicable
+Ces Conditions sont régies par le droit ukrainien. Si vous êtes consommateur, vous conservez aussi la protection des lois impératives du pays où vous vivez.
+## 17. Modification des Conditions
+Nous pouvons mettre à jour ces Conditions. La date en haut indique la dernière version ; les changements importants seront annoncés dans l'App. Si vous n'acceptez pas un changement, vous pouvez cesser d'utiliser l'App et résilier votre abonnement.
+## 18. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

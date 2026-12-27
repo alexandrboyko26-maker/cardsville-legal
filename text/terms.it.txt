@@ -1,0 +1,54 @@
+# Termini di utilizzo
+> Ultimo aggiornamento: 27 dicembre 2026
+Questi termini di utilizzo (i “Termini”) si applicano all'app Cardsville per iPhone (l'“App”), offerta da Oleksandr Boiko, sviluppatore indipendente (“noi”). Usando l'App accetti questi Termini e il [contratto di licenza standard di Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), anch'esso applicabile. Se non sei d'accordo, ti preghiamo di non usare l'App.
+## 1. Cos'è l'App
+Cardsville è un gioco di carte per divertirsi e imparare: Hearts, Spades ed Euchre contro avversari giocati dal computer. Non ci sono scommesse, monete né premi di valore reale, e nulla nell'App si può convertire in denaro.
+Il coach, le analisi delle mani e i numeri sull'abilità sono stime pensate per aiutarti a imparare.
+## 2. Chi può usarla
+Devi avere almeno 13 anni, o di più se la legge del tuo Paese prevede un'età superiore per accettare da solo termini simili. Se sei minorenne, chiedi a un genitore o tutore di leggere questi Termini e di approvare gli acquisti.
+## 3. Licenza
+Ti concediamo una licenza personale, non esclusiva, non trasferibile e revocabile per usare l'App sui dispositivi Apple che possiedi o controlli, per uso personale non commerciale, secondo questi Termini e le regole dell'App Store.
+## 4. Profilo e progressi
+- Puoi giocare come ospite o accedere con Apple. Scegli un nome che non sia offensivo o ingannevole.
+- I progressi sono salvati sul tuo iPhone. Se accedi, una copia viene conservata nel tuo iCloud. Se giochi come ospite ed elimini l'App, i progressi possono andare persi.
+- Puoi cancellare tutto in Impostazioni → I tuoi dati. L'operazione non si può annullare.
+## 5. Stelle e altri oggetti di gioco
+Stelle, premi, tavoli, dorsi, cornici e altri oggetti fanno parte del gioco e non sono una proprietà. Le stelle si guadagnano solo giocando e non si vendono mai. Gli oggetti non hanno valore in denaro e non si possono vendere, scambiare o cedere. Possiamo correggere un saldo alterato da un errore.
+## 6. Cardsville Plus
+Plus è facoltativo. Tutti e 3 i giochi, il coach in allenamento, le lezioni e tutto il Viaggio restano gratis. Ciò che Plus aggiunge, per esempio niente pubblicità e la possibilità di rigiocare ogni mano, è indicato nella schermata Plus prima dell'acquisto.
+- **Piani:** abbonamenti mensile e annuale con rinnovo automatico, e un acquisto unico chiamato Per sempre. Il prezzo nella tua valuta è mostrato prima della conferma.
+- **Il pagamento** viene addebitato sul tuo Account Apple alla conferma dell'acquisto o al termine di una prova gratuita.
+- **Prova gratuita:** i nuovi abbonati possono avere 7 giorni gratis con il piano annuale. Se non disdici almeno 24 ore prima della fine, la prova diventa un abbonamento annuale a pagamento. Apple decide chi ne ha diritto, di solito una volta a persona.
+- **Rinnovo:** un abbonamento si rinnova per lo stesso periodo, a meno che tu non disattivi il rinnovo automatico almeno 24 ore prima della fine del periodo in corso.
+- **Disdetta:** Impostazioni di iPhone → il tuo nome → Abbonamenti. Plus resta attivo fino alla fine del periodo pagato. Eliminare l'App non disdice un abbonamento.
+- **Variazioni di prezzo:** Apple ti avvisa prima e, dove la legge lo richiede, chiede il tuo consenso.
+- **Per sempre** è un pagamento unico senza rinnovo. Ti dà Plus finché l'App è disponibile. Se hai già un abbonamento, disdicilo tu, perché l'acquisto di Per sempre non lo interrompe.
+- **Ripristino:** usa Ripristina acquisti nelle Impostazioni su un altro dispositivo con lo stesso Account Apple.
+## 7. Rimborsi e recesso
+Pagamenti e rimborsi sono gestiti da Apple su [reportaproblem.apple.com](https://reportaproblem.apple.com). Se vivi nell'UE, nel Regno Unito o in un altro luogo con un diritto legale di recesso, conservi tale diritto nella misura prevista dalla tua legge.
+## 8. Pubblicità
+Senza Plus, l'App mostra brevi pubblicità tra le partite dopo i primi 3 giorni. Provengono da Google AdMob; vedi l'[informativa sulla privacy](privacy.html). Non controlliamo i prodotti o i siti mostrati nelle pubblicità.
+## 9. Avversari e leghe
+In questa versione ogni avversario è giocato dal computer, così come gli altri nomi nelle leghe settimanali. Seguono le tue stesse regole. Il gioco con altre persone è previsto; entrare nell'accesso anticipato è gratis e non garantisce una data. Aggiorneremo questi Termini quando arriverà.
+## 10. Gioco leale
+Ti chiediamo di non:
+- usare errori, automazioni o versioni modificate dell'App per ottenere un vantaggio;
+- cercare di ottenere Plus o oggetti di gioco in modi che l'App non offre;
+- interferire con l'App o decodificarla, salvo dove la legge lo consente.
+## 11. Diritti sull'App
+L'App, il suo design, il codice, le immagini, i suoni e il nome appartengono a Oleksandr Boiko o a chi ce li ha concessi in licenza, e sono protetti dalla legge. Le regole di Hearts, Spades ed Euchre sono tradizionali e appartengono a tutti.
+## 12. Altri servizi
+Acquisti, accesso e iCloud sono forniti da Apple, la pubblicità da Google. Valgono le loro condizioni, e non siamo responsabili dei servizi che non gestiamo.
+## 13. Modifiche all'App
+Possiamo aggiungere, modificare o rimuovere funzioni. Durante un periodo pagato non toglieremo l'essenziale di ciò che hai acquistato, salvo che lo richiedano la legge o la sicurezza. Se mai chiudessimo l'App, cercheremo di avvisarti almeno 30 giorni prima.
+## 14. Garanzia e responsabilità
+L'App è fornita “così com'è” e “secondo disponibilità”. Lavoriamo perché funzioni bene, ma non possiamo promettere che sia sempre disponibile o priva di errori, né che i progressi non vadano mai persi.
+Nei limiti consentiti dalla legge, non siamo responsabili di danni indiretti o consequenziali, né della perdita di dati o oggetti di gioco. Nulla in questi Termini limita i diritti che la legge riconosce ai consumatori e che non possono essere limitati.
+## 15. Fine dell'uso
+Puoi smettere di usare l'App in qualsiasi momento. Possiamo revocare la licenza in caso di violazioni gravi o ripetute di questi Termini.
+## 16. Legge applicabile
+Questi Termini sono regolati dalla legge dell'Ucraina. Se sei un consumatore, conservi anche la tutela delle norme imperative del Paese in cui vivi.
+## 17. Modifiche ai Termini
+Possiamo aggiornare questi Termini. La data in alto indica l'ultima versione; i cambiamenti importanti saranno annunciati nell'App. Se non accetti una modifica, puoi smettere di usare l'App e disdire l'abbonamento.
+## 18. Contatti
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

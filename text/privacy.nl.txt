@@ -1,0 +1,50 @@
+# Privacybeleid
+> Laatst bijgewerkt: 27 december 2026
+Dit privacybeleid legt uit hoe de app Cardsville voor iPhone (de “App”), aangeboden door Oleksandr Boiko, een onafhankelijke ontwikkelaar (“wij”, “ons”), met informatie omgaat. Oleksandr Boiko is verantwoordelijk voor deze informatie (de verwerkingsverantwoordelijke).
+**Kort gezegd:** je spel staat op je iPhone en, als je inlogt, in je eigen iCloud. Wij hebben geen servers die het ontvangen, we verkopen geen gegevens en gebruiken geen eigen analyse- of trackingtools. De enige derde partij die apparaatgegevens kan verzamelen is de advertentiedienst Google AdMob, en alleen als je zonder Plus speelt.
+## 1. Wat op je iPhone blijft
+- **Spelvoortgang** - sterren, level, Reis, lessen, prijzen, je collectie, statistieken en eerdere spellen.
+- **Profiel** - de naam die je kiest, je avatar, rand en kleur. Gebruik je een eigen foto, dan wordt die op de iPhone gecontroleerd en bijgesneden, alleen daar bewaard en nooit geüpload, ook niet naar iCloud.
+- **Instellingen** - taal, geluid, uiterlijk van de tafel, coach en herinneringen.
+Wij ontvangen hier niets van. Je iPhone kan de gegevens van de App opnemen in je eigen reservekopieën.
+## 2. Log in met Apple en iCloud
+Inloggen is niet verplicht; je kunt als gast spelen. Log je in met Apple, dan ontvangt de App een anonieme gebruikersidentificatie en, als je dat goedvindt, je naam, waarvan de voornaam voor je profiel wordt gebruikt. We vragen niet om je e-mailadres.
+Zolang je bent ingelogd, worden je profiel, voortgang, collectie, eerdere spellen en berichten in de App via Apple ook naar je eigen iCloud-account gekopieerd, zodat ze op een andere iPhone terugkomen. Wij kunnen die kopie niet openen. Je instellingen, een gepauzeerd spel en je avatarfoto worden niet gekopieerd. Wil je stoppen met kopiëren, log dan uit via Instellingen → Je gegevens → Log uit.
+## 3. Aankopen
+Cardsville Plus wordt verkocht via de in-app-aankopen van Apple. Apple verwerkt de betaling; wij zien je kaart- of bankgegevens nooit. De App krijgt alleen bevestigd wat er is gekocht en of het actief is.
+## 4. Advertenties als je zonder Plus speelt
+Na de eerste 3 dagen toont de App korte advertenties tussen spellen. Ze komen van Google AdMob, geleverd door Google Ireland Limited en Google LLC. Om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen, kan Google verzamelen:
+- apparaatinformatie zoals model, iOS-versie en taal, en apparaat- of advertentie-identificaties;
+- je IP-adres en de geschatte locatie die daaruit volgt;
+- hoe je met de advertenties omgaat, en technische gegevens over de werking van de advertentiedienst.
+Wat je kunt kiezen:
+- De advertentie-identificatie (IDFA) wordt alleen gebruikt als je tracking toestaat wanneer iOS daarom vraagt. Weiger je, dan zie je nog steeds advertenties, maar minder relevante. Je kunt dit wijzigen in iPhone-instellingen → Privacy en beveiliging → Tracking.
+- In de Europese Economische Ruimte, het VK en Zwitserland vraagt het toestemmingsbericht van Google om je keuze voordat er een advertentie wordt opgevraagd. Je kunt die later wijzigen via Instellingen → Advertentiekeuzes.
+- Met Cardsville Plus zijn er geen advertenties en vraagt de App er ook geen op.
+Hoe Google gegevens gebruikt, lees je op [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+## 5. Herinneringen
+Sta je meldingen toe, dan plant de App herinneringen op je iPhone, bijvoorbeeld over een gepauzeerd spel of een nieuwe gast van de week. Er wordt niets naar ons gestuurd. Je zet ze uit via Instellingen → Herinneringen of in de iPhone-instellingen.
+## 6. Camera en foto's
+De App gebruikt de camera of fotobibliotheek alleen als je een foto voor je avatar kiest. Alleen de gekozen foto wordt gebruikt, en die blijft op je iPhone.
+## 7. E-mails aan support
+Als je ons schrijft, ontvangen we je e-mailadres en wat je stuurt. We gebruiken dat alleen om je te antwoorden en bewaren het niet langer dan 24 maanden.
+## 8. Waarom informatie wordt gebruikt (rechtsgronden)
+- Om het spel te leveren waar je om vroeg, je voortgang te bewaren en aankopen te leveren - uitvoering van een overeenkomst.
+- Om gepersonaliseerde advertenties te tonen en de advertentie-identificatie te gebruiken - alleen met je toestemming, die je altijd kunt intrekken.
+- Om vragen te beantwoorden en de App en de gratis versie draaiend te houden - onze gerechtvaardigde belangen.
+## 9. Delen
+We verkopen of verhuren je informatie niet voor geld. Informatie bereikt anderen alleen zoals hierboven beschreven: Apple (inloggen, iCloud, aankopen) en Google (advertenties zonder Plus). Zij kunnen gegevens in andere landen verwerken volgens hun eigen waarborgen en privacybeleid.
+Sommige wetten, bijvoorbeeld in Californië, beschouwen gepersonaliseerde advertenties als het “delen” van persoonlijke informatie. Je kunt je afmelden door tracking te weigeren als iOS erom vraagt, het uit te zetten in de iPhone-instellingen of Plus te gebruiken. We behandelen je daardoor niet anders.
+## 10. Kinderen
+De App is niet gericht op kinderen onder de 13, of onder de leeftijd waarop een kind in jouw land toestemming kan geven voor gegevensgebruik (tot 16 in de EU). We verzamelen niet bewust informatie van hen. Denk je dat een kind ons informatie heeft gestuurd, schrijf ons dan en we verwijderen die.
+## 11. Je gegevens bewaren en verwijderen
+Gegevens op je iPhone blijven staan tot je ze verwijdert. Instellingen → Je gegevens → Verwijder account (of Verwijder mijn gegevens, als je als gast speelt) wist je profiel en voortgang van de iPhone en, als je bent ingelogd, uit je iCloud. Verwijder je de App, dan verdwijnen de gegevens van de iPhone, maar niet de kopie in je iCloud. Gebruik dus eerst Verwijder account als je beide weg wilt hebben.
+Ook Apple ontkoppelen: iPhone-instellingen → je naam → Log in met Apple. Aankopen blijven gekoppeld aan je Apple Account en kun je herstellen. Voor gegevens bij Google gebruik je de privacytools van Google.
+## 12. Beveiliging
+Je spelgegevens staan in de beveiligde opslag van de App en in je iCloud, en verbindingen met Apple en Google zijn versleuteld. Geen enkele methode is volledig veilig, daarom houden we de hoeveelheid gegevens zo klein mogelijk.
+## 13. Je rechten
+Afhankelijk van waar je woont, heb je mogelijk het recht om je gegevens in te zien, te corrigeren, te verwijderen of te exporteren, om bezwaar te maken tegen het gebruik of dat te beperken, en om toestemming in te trekken. Omdat bijna alles op je iPhone blijft, kun je het meeste in de App zelf doen. Voor al het andere kun je ons schrijven. Je kunt ook een klacht indienen bij de toezichthouder voor gegevensbescherming in jouw land.
+## 14. Wijzigingen
+We kunnen dit beleid bijwerken, bijvoorbeeld als spelen met andere mensen mogelijk wordt. De datum bovenaan toont de laatste versie; belangrijke wijzigingen kondigen we aan in de App.
+## 15. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

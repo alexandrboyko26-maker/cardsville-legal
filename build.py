@@ -2,12 +2,16 @@
 """text/<page>.<lang>.txt -> <page>.html. A new language = new text files + a line in LANGS and HOME."""
 import hashlib, html, re, pathlib
 R = pathlib.Path(__file__).parent
-LANGS = ["en", "uk"]
+LANGS = ["en", "fr", "de", "nl", "it", "uk"]
 # the version in the link makes browsers and GitHub drop the old copy at once
 V = lambda f: f + "?v=" + hashlib.md5((R / f).read_bytes()).hexdigest()[:8]
 TITLES = {"privacy": "Privacy Policy", "terms": "Terms of Use", "support": "Help and feedback"}
 HOME = {
     "en": ("Hearts, Spades and Euchre", "Play, learn and get better. No bets, no coins, just cards.", ["Privacy Policy", "Terms of Use", "Help and feedback"]),
+    "fr": ("Hearts, Spades et Euchre", "Jouez, apprenez, progressez. Ni mises ni pièces, juste des cartes.", ["Politique de confidentialité", "Conditions d'utilisation", "Aide et avis"]),
+    "de": ("Hearts, Spades und Euchre", "Spielen, lernen, besser werden. Keine Einsätze, keine Münzen, nur Karten.", ["Datenschutzerklärung", "Nutzungsbedingungen", "Hilfe und Feedback"]),
+    "nl": ("Hearts, Spades en Euchre", "Speel, leer en word beter. Geen inzetten, geen munten, alleen kaarten.", ["Privacybeleid", "Gebruiksvoorwaarden", "Hulp en feedback"]),
+    "it": ("Hearts, Spades ed Euchre", "Gioca, impara, migliora. Niente scommesse né monete, solo carte.", ["Informativa sulla privacy", "Termini di utilizzo", "Aiuto e commenti"]),
     "uk": ("Hearts, Spades і Euchre", "Грайте, вчіться, ставайте кращими. Без ставок і монет, лише карти.", ["Політика конфіденційності", "Умови використання", "Допомога й відгуки"]),
 }
 def inline(s):
