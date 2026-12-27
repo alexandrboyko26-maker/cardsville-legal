@@ -52,3 +52,4 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .app header, .app h1, .app .foot { display: none; }
 .app .wrap { padding: 8px 20px 40px; }
 .app .meta { margin-top: 0; }
+.app .card { background: rgba(255,255,255,.05); }
