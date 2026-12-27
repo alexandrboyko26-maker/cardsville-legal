@@ -48,3 +48,7 @@ h1, .brand span { font-family: ui-serif, "New York", Georgia, serif; }
 .btn { color: #1A1714; box-shadow: none; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 .lang button { min-height: 44px; }
+.app { background: transparent; min-height: 0; }
+.app header, .app h1, .app .foot { display: none; }
+.app .wrap { padding: 8px 20px 40px; }
+.app .meta { margin-top: 0; }
