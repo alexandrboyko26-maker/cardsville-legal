@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """text/<page>.<lang>.txt -> <page>.html. A new language = new text files + a line in LANGS and HOME."""
-import html, re, pathlib
+import hashlib, html, re, pathlib
 R = pathlib.Path(__file__).parent
 LANGS = ["en", "uk"]
+# the version in the link makes browsers and GitHub drop the old copy at once
+V = lambda f: f + "?v=" + hashlib.md5((R / f).read_bytes()).hexdigest()[:8]
 TITLES = {"privacy": "Privacy Policy", "terms": "Terms of Use", "support": "Help and feedback"}
 HOME = {
     "en": ("Hearts, Spades and Euchre", "Play, learn and get better. No bets, no coins, just cards.", ["Privacy Policy", "Terms of Use", "Help and feedback"]),
@@ -54,7 +56,7 @@ def page(name, title, desc, parts):
 <meta name="description" content="{desc}">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="{V("style.css")}">
 </head>
 <body>
 <div class="wrap">
@@ -67,7 +69,7 @@ def page(name, title, desc, parts):
 </main>
 <p class="foot">© 2026 Oleksandr Boiko · <a href="mailto:boiko.cooperation@gmail.com">boiko.cooperation@gmail.com</a></p>
 </div>
-<script src="lang.js"></script>
+<script src="{V("lang.js")}"></script>
 </body>
 </html>
 ''')
