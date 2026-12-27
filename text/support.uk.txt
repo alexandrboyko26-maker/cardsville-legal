@@ -3,6 +3,7 @@
 == Написати нам
 Знайшли помилку чи маєте ідею? Напишіть нам і додайте модель iPhone та версію iOS.
 !! Написати | mailto:boiko.cooperation@gmail.com?subject=Cardsville%20support
+Або вручну: [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
 == Питання
 ? Як скасувати Plus?
 На iPhone відкрийте **Налаштування → ваше ім'я → Підписки → Cardsville** і натисніть «Скасувати». Зробіть це щонайменше за 24 години до подовження. Plus працює до кінця оплаченого періоду. План «Назавжди» скасовувати не потрібно.

@@ -3,6 +3,7 @@
 == Contact us
 Found a bug or have an idea? Write to us and add your iPhone model and iOS version.
 !! Write to us | mailto:boiko.cooperation@gmail.com?subject=Cardsville%20support
+Or by hand: [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
 == Questions
 ? How do I cancel Plus?
 On your iPhone open **Settings → your name → Subscriptions → Cardsville** and tap Cancel. Do it at least 24 hours before renewal. Plus stays on until the paid period ends. Forever has nothing to cancel.
