@@ -1,0 +1,22 @@
+# Help and feedback
+> We usually reply within 1-2 days.
+== Contact us
+Found a bug or have an idea? Write to us and add your iPhone model and iOS version.
+!! Write to us | mailto:boiko.cooperation@gmail.com?subject=Cardsville%20support
+== Questions
+? How do I cancel Plus?
+On your iPhone open **Settings → your name → Subscriptions → Cardsville** and tap Cancel. Do it at least 24 hours before renewal. Plus stays on until the paid period ends. Forever has nothing to cancel.
+? I paid, but Plus isn't on
+Open **Settings → Restore purchases** in the game, with the same Apple Account you paid with. If that doesn't help, write to us with the date of purchase.
+? How do I get a refund?
+Purchases are made through Apple, so refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+? Will my progress move to a new iPhone?
+Yes, if you sign in with Apple on both. Your progress is saved in your own iCloud. If you don't see it, check that iCloud Drive is on in iPhone Settings and that both phones use the same Apple Account. Your avatar photo and settings stay on the old phone.
+? Why do I see ads, and how do I turn them off?
+Short ads between games keep Cardsville free. There are none in the first 3 days, and none with Plus.
+? Are my opponents real people?
+Not yet. In this version all opponents are computer players. Tables with real people are in the works - join the early access in the Play tab.
+? Can I buy stars?
+No. Stars are only earned by playing.
+? How do I delete my account?
+In the game open **Settings → Your data → Delete account**. This erases your profile and progress from the iPhone and from your iCloud, and can't be undone. It does not cancel a subscription, so cancel Plus separately.

@@ -1,0 +1,54 @@
+# Terms of Use
+> Last updated: 27 December 2026
+These Terms of Use (the “Terms”) apply to the Cardsville app for iPhone (the “App”), provided by Oleksandr Boiko, an independent developer (“we”, “us”). By using the App you agree to these Terms and to Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which also applies. If you don't agree, please don't use the App.
+## 1. What the App is
+Cardsville is a card game for fun and learning: Hearts, Spades and Euchre against computer opponents. There are no bets, no coins and no prizes of real value, and nothing in the App can be cashed out.
+The coach, hand reviews and skill numbers are estimates made to help you learn.
+## 2. Who can use it
+You must be at least 13, or older if the law of your country sets a higher age for agreeing to such terms by yourself. If you are younger than the age of majority, ask a parent or guardian to read these Terms and to approve purchases.
+## 3. Licence
+We give you a personal, non-exclusive, non-transferable, revocable licence to use the App on Apple devices you own or control, for your own non-commercial use, under these Terms and the App Store rules.
+## 4. Your profile and progress
+- You can play as a guest or sign in with Apple. Pick a name that isn't offensive or misleading.
+- Your progress is stored on your iPhone. If you sign in, a copy is kept in your own iCloud. If you play as a guest and delete the App, your progress may be lost.
+- You can erase everything in Settings → Your data. This can't be undone.
+## 5. Stars and other game items
+Stars, awards, table looks, card backs, frames and other items are part of the game, not property. Stars are earned only by playing and are never sold. Items have no cash value and can't be sold, exchanged or passed to others. We may correct a balance that changed because of an error.
+## 6. Cardsville Plus
+Plus is optional. All 3 games, the coach in training, the lessons and the whole Journey stay free. What Plus adds, for example no ads and any deal again, is shown on the Plus screen before you buy.
+- **Plans:** monthly and yearly subscriptions that renew automatically, and a one-time purchase called Forever. The price in your currency is shown before you confirm.
+- **Payment** is charged to your Apple Account when you confirm the purchase, or when a free trial ends.
+- **Free trial:** new subscribers may get 7 days free with the yearly plan. Unless you cancel at least 24 hours before the trial ends, it turns into a paid yearly subscription. Apple decides who is eligible, usually once per person.
+- **Renewal:** a subscription renews for the same period unless you turn off auto-renewal at least 24 hours before the current period ends.
+- **Cancelling:** iPhone Settings → your name → Subscriptions. Plus stays on until the paid period ends. Deleting the App does not cancel a subscription.
+- **Price changes:** Apple tells you first and, where the law requires, asks for your consent.
+- **Forever** is one payment without renewal. It gives you Plus for as long as the App is available. If you already have a subscription, cancel it yourself, as buying Forever does not end it.
+- **Restore:** use Restore purchases in Settings on another device with the same Apple Account.
+## 7. Refunds and withdrawal
+Payments and refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you live in the EU, the UK or another place with a legal right of withdrawal, you keep that right as far as your law gives it.
+## 8. Ads
+Without Plus, the App shows short ads between games after your first 3 days. The ads come from Google AdMob; see the [Privacy Policy](privacy.html). We don't control the products or sites shown in ads.
+## 9. Opponents and leagues
+In this version every opponent is a computer player, and so are the other names in the weekly leagues. They follow the same rules as you. Playing with other people is planned; joining the early access is free and doesn't guarantee a date. We will update these Terms when it arrives.
+## 10. Fair play
+Please don't:
+- use bugs, automation or modified versions of the App to get an advantage;
+- try to get Plus or game items in ways the App doesn't offer;
+- interfere with the App or reverse engineer it, except where the law allows this.
+## 11. Rights to the App
+The App, its design, code, art, sounds and name belong to Oleksandr Boiko or to those who licensed them to us, and are protected by law. The rules of Hearts, Spades and Euchre are traditional and belong to everyone.
+## 12. Other services
+Purchases, sign-in and iCloud are provided by Apple, ads by Google. Their own terms apply to them, and we are not responsible for services we don't run.
+## 13. Changes to the App
+We may add, change or remove features. We won't take away the core of what you have paid for during a paid period, except where the law or security requires it. If we ever close the App, we will try to tell you at least 30 days before.
+## 14. Disclaimer and liability
+The App is provided “as is” and “as available”. We work to keep it running well, but we can't promise that it will always be available or free of errors, or that progress will never be lost.
+To the extent allowed by law, we are not liable for indirect or consequential damages, or for loss of data or game items. Nothing in these Terms limits rights that consumer law gives you and that can't be limited.
+## 15. Ending use
+You can stop using the App at any time. We may end your licence if you seriously or repeatedly break these Terms.
+## 16. Governing law
+These Terms are governed by the laws of Ukraine. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live.
+## 17. Changes to these Terms
+We may update these Terms. The date at the top shows the latest version; important changes will be announced in the App. If you don't agree with a change, you can stop using the App and cancel your subscription.
+## 18. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)

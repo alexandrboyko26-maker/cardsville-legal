@@ -1,0 +1,50 @@
+# Privacy Policy
+> Last updated: 27 December 2026
+This Privacy Policy explains how the Cardsville app for iPhone (the “App”), provided by Oleksandr Boiko, an independent developer (“we”, “us”), handles information. Oleksandr Boiko is responsible for this information (the data controller).
+**The short version:** your game lives on your iPhone and, if you sign in, in your own iCloud. We have no servers that receive it, we don't sell data and we don't run analytics or tracking tools of our own. The only third party that may collect device data is the advertising service Google AdMob, and only if you play without Plus.
+## 1. What stays on your iPhone
+- **Game progress** - stars, level, Journey, lessons, awards, your collection, statistics and past games.
+- **Profile** - the name you choose, your avatar, frame and colour. If you use your own photo, it is checked and cropped on the iPhone, kept only there and never uploaded, not even to iCloud.
+- **Settings** - language, sound, table look, coach and reminders.
+We don't receive any of this. Your iPhone may include the App's data in your own device backups.
+## 2. Sign in with Apple and iCloud
+Signing in is optional; you can play as a guest. If you sign in with Apple, the App receives an anonymous user identifier and, if you agree, your name, from which it uses the first name for your profile. We don't ask for your email address.
+While you are signed in, your profile, progress, collection, past games and in-app messages are also copied to your own iCloud account through Apple, so that they come back on another iPhone. We can't open this copy. Your settings, a paused game and your avatar photo are not copied. To stop copying, sign out in Settings → Your data → Sign out.
+## 3. Purchases
+Cardsville Plus is sold through Apple's In-App Purchase. Apple processes the payment; we never see your card or bank details. The App only receives confirmation of what was bought and whether it is active.
+## 4. Ads when you play without Plus
+After the first 3 days the App shows short ads between games. They are served by Google AdMob, provided by Google Ireland Limited and Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, Google may collect:
+- device information such as model, iOS version and language, and device or advertising identifiers;
+- your IP address and the approximate location derived from it;
+- how you interact with the ads, and technical data about how the ad service works.
+What you can choose:
+- The advertising identifier (IDFA) is used only if you allow tracking when iOS asks. If you decline, ads still show but are less relevant. You can change this in iPhone Settings → Privacy & Security → Tracking.
+- In the European Economic Area, the UK and Switzerland, Google's consent message asks for your choice before any ad is requested. You can change it later in Settings → Ad choices.
+- With Cardsville Plus there are no ads, and the App requests none.
+How Google uses data is explained at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+## 5. Reminders
+If you allow notifications, the App schedules reminders on your iPhone, for example about a paused game or a new guest of the week. Nothing is sent to us. You can turn them off in Settings → Reminders or in iPhone Settings.
+## 6. Camera and photos
+The App uses the camera or photo library only when you choose a photo for your avatar. Only the picture you pick is used, and it stays on your iPhone.
+## 7. Support emails
+If you write to us, we receive your email address and what you send. We use it only to answer you and keep it no longer than 24 months.
+## 8. Why information is used (legal bases)
+- To provide the game you asked for, keep your progress and deliver purchases - performance of a contract.
+- To show personalised ads and use the advertising identifier - only with your consent, which you can withdraw at any time.
+- To answer support requests and to keep the App and its free version working - our legitimate interests.
+## 9. Sharing
+We don't sell or rent your information for money. Information reaches others only as described above: Apple (sign-in, iCloud, purchases) and Google (ads without Plus). They may process data in other countries under their own safeguards and privacy policies.
+Some laws, for example in California, treat personalised advertising as “sharing” of personal information. You can opt out by declining tracking when iOS asks, by turning it off in iPhone Settings, or by using Plus. We don't treat you differently for this.
+## 10. Children
+The App is not directed to children under 13, or under the age at which a child can consent to data use in your country (up to 16 in the EU). We don't knowingly collect information from them. If you believe a child has sent us information, write to us and we will delete it.
+## 11. Keeping and deleting your data
+Data on your iPhone stays until you delete it. Settings → Your data → Delete account (or Delete my data, if you play as a guest) erases your profile and progress from the iPhone and, if you are signed in, from your iCloud. Deleting the App removes its data from the iPhone, but not the copy in your iCloud, so use Delete account first if you want both gone.
+To unlink Apple as well: iPhone Settings → your name → Sign in with Apple. Purchases stay linked to your Apple Account and can be restored. For data held by Google, see Google's own privacy tools.
+## 12. Security
+Your game data is kept in the App's protected storage and in your iCloud, and connections to Apple and Google are encrypted. No method is perfectly secure, so we keep the amount of data as small as possible.
+## 13. Your rights
+Depending on where you live, you may have the right to access, correct, delete or export your data, to object to or restrict its use, and to withdraw consent. As almost everything stays on your iPhone, you can do most of this in the App. For anything else, write to us. You can also complain to your local data protection authority.
+## 14. Changes
+We may update this policy, for example when playing with other people becomes available. The date at the top shows the latest version; important changes will be announced in the App.
+## 15. Contact
+Oleksandr Boiko · [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
