@@ -6,7 +6,7 @@ Hai trovato un errore o hai un'idea? Scrivici indicando il modello di iPhone e l
 Oppure direttamente: [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
 == Domande
 ? Come disdico Plus?
-Sul tuo iPhone apri **Impostazioni → il tuo nome → Abbonamenti → Cardsville** e tocca Annulla. Fallo almeno 24 ore prima del rinnovo. Plus resta attivo fino alla fine del periodo pagato. Con Per sempre non c'è nulla da disdire.
+Sul tuo iPhone apri **Impostazioni → il tuo nome → Abbonamenti → Cardsville** e tocca Annulla. Fallo almeno 24 ore prima del rinnovo. Plus resta attivo fino alla fine del periodo pagato.
 ? Ho pagato, ma Plus non è attivo
 Apri **Impostazioni → Ripristina acquisti** nel gioco, con lo stesso Account Apple usato per pagare. Se non basta, scrivici indicando la data di acquisto.
 ? Come ottengo un rimborso?
@@ -14,7 +14,7 @@ Gli acquisti passano da Apple, che gestisce quindi i rimborsi su [reportaproblem
 ? I miei progressi passeranno su un nuovo iPhone?
 Sì, se accedi con Apple su entrambi. I progressi sono salvati nel tuo iCloud. Se non li vedi, controlla che iCloud Drive sia attivo nelle Impostazioni di iPhone e che i due telefoni usino lo stesso Account Apple. La foto dell'avatar e le impostazioni restano sul vecchio telefono.
 ? Perché vedo la pubblicità, e come la tolgo?
-Brevi pubblicità tra le partite mantengono Cardsville gratis. Non ce ne sono nei primi 3 giorni, né con Plus.
+Brevi pubblicità tra le partite mantengono Cardsville gratis. Non ce ne sono nei primi 3 giorni, né con Plus a pagamento. Nella settimana gratis del piano annuale ci sono anche nei giorni 4-7.
 ? I miei avversari sono persone vere?
 Non ancora. In questa versione tutti gli avversari sono giocati dal computer. Stiamo preparando tavoli con persone vere - entra nell'accesso anticipato nella scheda Gioca.
 ? Posso comprare le stelle?

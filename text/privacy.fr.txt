@@ -1,7 +1,7 @@
 # Politique de confidentialité
-> Dernière mise à jour : 27 décembre 2026
+> Dernière mise à jour : 28 décembre 2026
 Cette politique de confidentialité explique comment l'app Cardsville pour iPhone (l'« App »), proposée par Oleksandr Boiko, développeur indépendant (« nous »), traite les informations. Oleksandr Boiko est responsable du traitement de ces informations.
-**En bref :** votre jeu reste sur votre iPhone et, si vous vous connectez, dans votre propre iCloud. Nous n'avons aucun serveur qui le reçoit, nous ne vendons pas de données et nous n'utilisons aucun outil d'analyse ou de suivi à nous. Le seul tiers susceptible de recueillir des données de l'appareil est le service publicitaire Google AdMob, et seulement si vous jouez sans Plus.
+**En bref :** votre jeu reste sur votre iPhone et, si vous vous connectez, dans votre propre iCloud. Nous n'avons aucun serveur qui le reçoit, nous ne vendons pas de données et nous n'utilisons aucun outil d'analyse ou de suivi à nous. Le seul tiers susceptible de recueillir des données de l'appareil est le service publicitaire Google AdMob, et seulement si vous jouez sans formule Plus payée.
 ## 1. Ce qui reste sur votre iPhone
 - **Progression** - étoiles, niveau, Voyage, leçons, récompenses, votre collection, statistiques et parties passées.
 - **Profil** - le nom que vous choisissez, votre avatar, son cadre et sa couleur. Si vous utilisez votre propre photo, elle est vérifiée et recadrée sur l'iPhone, conservée uniquement là et jamais envoyée, pas même dans iCloud.
@@ -20,7 +20,7 @@ Après les 3 premiers jours, l'App affiche de courtes publicités entre les part
 Vos choix :
 - L'identifiant publicitaire (IDFA) n'est utilisé que si vous autorisez le suivi quand iOS le demande. Si vous refusez, les publicités restent, mais sont moins adaptées. Vous pouvez changer cela dans les Réglages de l'iPhone → Confidentialité et sécurité → Suivi.
 - Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google vous demande votre choix avant toute demande de publicité. Vous pouvez le modifier plus tard dans Réglages → Choix des pubs.
-- Avec Cardsville Plus, il n'y a pas de publicité et l'App n'en demande aucune.
+- Avec une formule Cardsville Plus payée, il n'y a pas de publicité et l'App n'en demande aucune. Pendant la semaine gratuite, cela vaut pour les jours 1-3.
 La façon dont Google utilise les données est expliquée sur [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 ## 5. Rappels
 Si vous autorisez les notifications, l'App programme des rappels sur votre iPhone, par exemple pour une partie en pause ou un nouvel invité de la semaine. Rien ne nous est envoyé. Vous pouvez les désactiver dans Réglages → Rappels ou dans les Réglages de l'iPhone.

@@ -6,7 +6,7 @@ Fehler gefunden oder eine Idee? Schreiben Sie uns und nennen Sie Ihr iPhone-Mode
 Oder direkt: [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
 == Fragen
 ? Wie kündige ich Plus?
-Öffnen Sie auf Ihrem iPhone **Einstellungen → Ihr Name → Abonnements → Cardsville** und tippen Sie auf Kündigen. Tun Sie das mindestens 24 Stunden vor der Verlängerung. Plus bleibt bis zum Ende des bezahlten Zeitraums aktiv. Bei Für immer gibt es nichts zu kündigen.
+Öffnen Sie auf Ihrem iPhone **Einstellungen → Ihr Name → Abonnements → Cardsville** und tippen Sie auf Kündigen. Tun Sie das mindestens 24 Stunden vor der Verlängerung. Plus bleibt bis zum Ende des bezahlten Zeitraums aktiv.
 ? Ich habe bezahlt, aber Plus ist nicht aktiv
 Öffnen Sie im Spiel **Einstellungen → Käufe wiederherstellen**, mit demselben Apple Account, mit dem Sie bezahlt haben. Hilft das nicht, schreiben Sie uns mit dem Kaufdatum.
 ? Wie bekomme ich mein Geld zurück?
@@ -14,7 +14,7 @@ Käufe laufen über Apple, daher bearbeitet Apple Erstattungen unter [reportapro
 ? Kommt mein Fortschritt auf ein neues iPhone mit?
 Ja, wenn Sie sich auf beiden mit Apple anmelden. Ihr Fortschritt wird in Ihrer eigenen iCloud gesichert. Fehlt er, prüfen Sie, ob iCloud Drive in den iPhone-Einstellungen aktiv ist und beide Telefone denselben Apple Account nutzen. Avatarfoto und Einstellungen bleiben auf dem alten Telefon.
 ? Warum sehe ich Werbung, und wie schalte ich sie ab?
-Kurze Werbung zwischen den Partien hält Cardsville kostenlos. In den ersten 3 Tagen und mit Plus gibt es keine.
+Kurze Werbung zwischen den Partien hält Cardsville kostenlos. In den ersten 3 Tagen und mit bezahltem Plus gibt es keine. In der Gratiswoche des Jahresabos gibt es an Tag 4-7 ebenfalls Werbung.
 ? Sind meine Gegner echte Menschen?
 Noch nicht. In dieser Version sind alle Gegner Computerspieler. Tische mit echten Menschen sind in Arbeit - machen Sie im Tab Spielen beim Early Access mit.
 ? Kann ich Sterne kaufen?

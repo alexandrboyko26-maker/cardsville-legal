@@ -1,7 +1,7 @@
 # Privacybeleid
-> Laatst bijgewerkt: 27 december 2026
+> Laatst bijgewerkt: 28 december 2026
 Dit privacybeleid legt uit hoe de app Cardsville voor iPhone (de “App”), aangeboden door Oleksandr Boiko, een onafhankelijke ontwikkelaar (“wij”, “ons”), met informatie omgaat. Oleksandr Boiko is verantwoordelijk voor deze informatie (de verwerkingsverantwoordelijke).
-**Kort gezegd:** je spel staat op je iPhone en, als je inlogt, in je eigen iCloud. Wij hebben geen servers die het ontvangen, we verkopen geen gegevens en gebruiken geen eigen analyse- of trackingtools. De enige derde partij die apparaatgegevens kan verzamelen is de advertentiedienst Google AdMob, en alleen als je zonder Plus speelt.
+**Kort gezegd:** je spel staat op je iPhone en, als je inlogt, in je eigen iCloud. Wij hebben geen servers die het ontvangen, we verkopen geen gegevens en gebruiken geen eigen analyse- of trackingtools. De enige derde partij die apparaatgegevens kan verzamelen is de advertentiedienst Google AdMob, en alleen als je zonder betaald Plus speelt.
 ## 1. Wat op je iPhone blijft
 - **Spelvoortgang** - sterren, level, Reis, lessen, prijzen, je collectie, statistieken en eerdere spellen.
 - **Profiel** - de naam die je kiest, je avatar, rand en kleur. Gebruik je een eigen foto, dan wordt die op de iPhone gecontroleerd en bijgesneden, alleen daar bewaard en nooit geüpload, ook niet naar iCloud.
@@ -20,7 +20,7 @@ Na de eerste 3 dagen toont de App korte advertenties tussen spellen. Ze komen va
 Wat je kunt kiezen:
 - De advertentie-identificatie (IDFA) wordt alleen gebruikt als je tracking toestaat wanneer iOS daarom vraagt. Weiger je, dan zie je nog steeds advertenties, maar minder relevante. Je kunt dit wijzigen in iPhone-instellingen → Privacy en beveiliging → Tracking.
 - In de Europese Economische Ruimte, het VK en Zwitserland vraagt het toestemmingsbericht van Google om je keuze voordat er een advertentie wordt opgevraagd. Je kunt die later wijzigen via Instellingen → Advertentiekeuzes.
-- Met Cardsville Plus zijn er geen advertenties en vraagt de App er ook geen op.
+- Met een betaald Cardsville Plus zijn er geen advertenties en vraagt de App er ook geen op. In de gratis week geldt dat voor dag 1-3.
 Hoe Google gegevens gebruikt, lees je op [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 ## 5. Herinneringen
 Sta je meldingen toe, dan plant de App herinneringen op je iPhone, bijvoorbeeld over een gepauzeerd spel of een nieuwe gast van de week. Er wordt niets naar ons gestuurd. Je zet ze uit via Instellingen → Herinneringen of in de iPhone-instellingen.
