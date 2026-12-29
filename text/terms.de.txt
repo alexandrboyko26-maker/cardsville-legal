@@ -26,7 +26,7 @@ Plus ist freiwillig. Alle 3 Spiele, der Coach im Training, die Lektionen und die
 ## 7. Erstattung und Widerruf
 Zahlungen und Erstattungen wickelt Apple unter [reportaproblem.apple.com](https://reportaproblem.apple.com) ab. Leben Sie in der EU, im Vereinigten Königreich oder an einem anderen Ort mit gesetzlichem Widerrufsrecht, behalten Sie dieses Recht, soweit Ihr Gesetz es vorsieht.
 ## 8. Werbung
-Ohne Plus zeigt die App nach Ihren ersten 3 Tagen kurze Werbung zwischen den Partien und beim Verlassen einer pausierten Partie. Sie kommt von Google AdMob; siehe [Datenschutzerklärung](privacy.html). Auf die beworbenen Produkte und Seiten haben wir keinen Einfluss.
+Ohne Plus zeigt die App nach Ihren ersten 7 Tagen kurze Werbung zwischen den Partien und beim Verlassen einer pausierten Partie. Sie kommt von Google AdMob; siehe [Datenschutzerklärung](privacy.html). Auf die beworbenen Produkte und Seiten haben wir keinen Einfluss.
 ## 9. Gegner und Ligen
 In dieser Version sind alle Gegner Computerspieler, ebenso die anderen Namen in den Wochenligen. Für sie gelten dieselben Regeln wie für Sie. Das Spielen mit anderen Menschen ist geplant; die Teilnahme am Early Access ist kostenlos und garantiert keinen Termin. Wir aktualisieren diese Bedingungen, wenn es so weit ist.
 ## 10. Faires Spiel

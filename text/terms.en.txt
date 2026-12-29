@@ -26,7 +26,7 @@ Plus is optional. All 3 games, the coach in training, the lessons and the whole 
 ## 7. Refunds and withdrawal
 Payments and refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you live in the EU, the UK or another place with a legal right of withdrawal, you keep that right as far as your law gives it.
 ## 8. Ads
-Without Plus the App shows short ads between games, or when you leave a paused game, after your first 3 days. The ads come from Google AdMob; see the [Privacy Policy](privacy.html). We don't control the products or sites shown in ads.
+Without Plus the App shows short ads between games, or when you leave a paused game, after your first 7 days. The ads come from Google AdMob; see the [Privacy Policy](privacy.html). We don't control the products or sites shown in ads.
 ## 9. Opponents and leagues
 In this version every opponent is a computer player, and so are the other names in the weekly leagues. They follow the same rules as you. Playing with other people is planned; joining the early access is free and doesn't guarantee a date. We will update these Terms when it arrives.
 ## 10. Fair play

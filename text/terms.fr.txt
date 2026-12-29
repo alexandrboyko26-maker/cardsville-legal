@@ -26,7 +26,7 @@ Plus est facultatif. Les 3 jeux, le coach à l'entraînement, les leçons et tou
 ## 7. Remboursements et rétractation
 Les paiements et remboursements sont gérés par Apple sur [reportaproblem.apple.com](https://reportaproblem.apple.com). Si vous vivez dans l'UE, au Royaume-Uni ou ailleurs avec un droit légal de rétractation, vous conservez ce droit dans la mesure prévue par votre loi.
 ## 8. Publicités
-Sans Plus, l'App affiche de courtes publicités entre les parties, ou quand vous quittez une partie en pause, après vos 3 premiers jours. Elles viennent de Google AdMob ; consultez la [politique de confidentialité](privacy.html). Nous ne contrôlons pas les produits ou sites présentés dans les publicités.
+Sans Plus, l'App affiche de courtes publicités entre les parties, ou quand vous quittez une partie en pause, après vos 7 premiers jours. Elles viennent de Google AdMob ; consultez la [politique de confidentialité](privacy.html). Nous ne contrôlons pas les produits ou sites présentés dans les publicités.
 ## 9. Adversaires et ligues
 Dans cette version, chaque adversaire est joué par l'ordinateur, tout comme les autres noms des ligues hebdomadaires. Ils suivent les mêmes règles que vous. Le jeu avec d'autres personnes est prévu ; rejoindre l'accès anticipé est gratuit et ne garantit aucune date. Nous mettrons ces Conditions à jour à son arrivée.
 ## 10. Jeu loyal
