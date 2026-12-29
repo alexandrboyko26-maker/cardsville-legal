@@ -14,9 +14,9 @@ Aankopen lopen via Apple, dus Apple behandelt terugbetalingen op [reportaproblem
 ? Gaat mijn voortgang mee naar een nieuwe iPhone?
 Ja, als je op beide inlogt met Apple. Je voortgang wordt bewaard in je eigen iCloud. Zie je hem niet, controleer dan of iCloud Drive aanstaat in de iPhone-instellingen en of beide telefoons hetzelfde Apple Account gebruiken. Je instellingen en avatarfoto zitten niet in deze kopie; ze gaan alleen mee als je de hele iPhone overzet of herstelt vanaf je eigen reservekopie.
 ? Waarom zie ik advertenties, en hoe zet ik ze uit?
-Korte advertenties tussen spellen houden Cardsville gratis. De eerste 3 dagen zijn er geen, en met Plus ook niet, de hele gratis week inbegrepen.
+Korte advertenties tussen spellen, of als je een gepauzeerd spel verlaat, houden Cardsville gratis. De eerste 3 dagen zijn er geen, en met Plus ook niet, de hele gratis week inbegrepen.
 ? Moet ik betalen na de gratis week?
-Nee. Zeg minstens 24 uur voor het einde op en je betaalt niets. Alle 3 spellen, de lessen, de coach bij de training en de hele Reis blijven gratis. Zonder Plus zijn er korte advertenties tussen spellen en zijn sommige extra's beperkt, bijvoorbeeld een ronde opnieuw spelen en de volledige analyse. Zeg je niet op, dan begint het jaarabonnement.
+Nee. Zeg minstens 24 uur voor het einde op en je betaalt niets. Alle 3 spellen, de lessen, de coach bij de training en de hele Reis blijven gratis. Zonder Plus zijn er korte advertenties tussen spellen en zijn sommige extra's beperkt, bijvoorbeeld een ronde opnieuw spelen en de volledige analyse. Zeg je niet op, dan begint het gekozen abonnement.
 ? Waar zijn mijn gegevens?
 Op je iPhone en, als je inlogt, in je eigen iCloud. Wij hebben geen servers en kunnen ze niet zien. Het spel laat dit zien in **Instellingen → Je gegevens → Waar je gegevens zijn**.
 ? Zijn mijn tegenstanders echte mensen?

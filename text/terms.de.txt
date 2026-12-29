@@ -18,7 +18,7 @@ Sterne, Auszeichnungen, Tische, Kartenrücken, Rahmen und andere Inhalte sind Te
 Plus ist freiwillig. Alle 3 Spiele, der Coach im Training, die Lektionen und die ganze Reise bleiben kostenlos. Was Plus hinzufügt, zum Beispiel keine Werbung und jede Runde noch einmal, sehen Sie vor dem Kauf auf dem Plus-Bildschirm.
 - **Angebote:** Monats- und Jahresabos, die sich automatisch verlängern. Der Preis in Ihrer Währung wird vor der Bestätigung angezeigt.
 - **Die Zahlung** wird Ihrem Apple Account belastet, wenn Sie den Kauf bestätigen oder wenn ein kostenloser Probezeitraum endet.
-- **Kostenlos testen:** Neue Abonnenten erhalten beim Jahresabo möglicherweise 7 Tage kostenlos. Kündigen Sie nicht mindestens 24 Stunden vor Ende, wird daraus ein bezahltes Jahresabo. Apple entscheidet, wer berechtigt ist, in der Regel einmal pro Person. Die Gratiswoche ist das volle Plus: an allen 7 Tagen keine Werbung und alle Plus-Funktionen. **Sie müssen kein Abo abschließen:** Wenn Sie kündigen oder die Gratiswoche nie beginnen, spielen Sie kostenlos weiter, mit den Grenzen der Gratisversion und kurzer Werbung zwischen den Partien.
+- **Kostenlos testen:** Neue Abonnenten erhalten beim Monats- oder Jahresabo möglicherweise 7 Tage kostenlos, einmal für beide zusammen. Kündigen Sie nicht mindestens 24 Stunden vor Ende, wird daraus das gewählte kostenpflichtige Abo. Apple entscheidet, wer berechtigt ist, in der Regel einmal pro Person. Die Gratiswoche ist das volle Plus: an allen 7 Tagen keine Werbung und alle Plus-Funktionen. **Sie müssen kein Abo abschließen:** Wenn Sie kündigen oder die Gratiswoche nie beginnen, spielen Sie kostenlos weiter, mit den Grenzen der Gratisversion und kurzer Werbung zwischen den Partien.
 - **Verlängerung:** Ein Abo verlängert sich um denselben Zeitraum, wenn Sie die automatische Verlängerung nicht mindestens 24 Stunden vor Ablauf ausschalten.
 - **Kündigung:** iPhone-Einstellungen → Ihr Name → Abonnements. Plus bleibt bis zum Ende des bezahlten Zeitraums aktiv. Das Löschen der App kündigt kein Abo.
 - **Preisänderungen:** Apple informiert Sie vorher und bittet, wo das Gesetz es verlangt, um Zustimmung.
@@ -26,7 +26,7 @@ Plus ist freiwillig. Alle 3 Spiele, der Coach im Training, die Lektionen und die
 ## 7. Erstattung und Widerruf
 Zahlungen und Erstattungen wickelt Apple unter [reportaproblem.apple.com](https://reportaproblem.apple.com) ab. Leben Sie in der EU, im Vereinigten Königreich oder an einem anderen Ort mit gesetzlichem Widerrufsrecht, behalten Sie dieses Recht, soweit Ihr Gesetz es vorsieht.
 ## 8. Werbung
-Ohne Plus zeigt die App nach Ihren ersten 3 Tagen kurze Werbung zwischen den Partien. Sie kommt von Google AdMob; siehe [Datenschutzerklärung](privacy.html). Auf die beworbenen Produkte und Seiten haben wir keinen Einfluss.
+Ohne Plus zeigt die App nach Ihren ersten 3 Tagen kurze Werbung zwischen den Partien und beim Verlassen einer pausierten Partie. Sie kommt von Google AdMob; siehe [Datenschutzerklärung](privacy.html). Auf die beworbenen Produkte und Seiten haben wir keinen Einfluss.
 ## 9. Gegner und Ligen
 In dieser Version sind alle Gegner Computerspieler, ebenso die anderen Namen in den Wochenligen. Für sie gelten dieselben Regeln wie für Sie. Das Spielen mit anderen Menschen ist geplant; die Teilnahme am Early Access ist kostenlos und garantiert keinen Termin. Wir aktualisieren diese Bedingungen, wenn es so weit ist.
 ## 10. Faires Spiel

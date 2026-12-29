@@ -13,7 +13,7 @@ Zolang je bent ingelogd, worden je profiel, voortgang, collectie, eerdere spelle
 ## 3. Aankopen
 Cardsville Plus wordt verkocht via de in-app-aankopen van Apple. Apple verwerkt de betaling; wij zien je kaart- of bankgegevens nooit. De App krijgt alleen bevestigd wat er is gekocht en of het actief is.
 ## 4. Advertenties als je zonder Plus speelt
-Na de eerste 3 dagen toont de App korte advertenties tussen spellen. Ze komen van Google AdMob, geleverd door Google Ireland Limited en Google LLC. Om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen, kan Google verzamelen:
+Na de eerste 3 dagen toont de App korte advertenties tussen spellen, of als je een gepauzeerd spel verlaat. Ze komen van Google AdMob, geleverd door Google Ireland Limited en Google LLC. Om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen, kan Google verzamelen:
 - apparaatinformatie zoals model, iOS-versie en taal, en apparaat- of advertentie-identificaties;
 - je IP-adres en de geschatte locatie die daaruit volgt;
 - hoe je met de advertenties omgaat, en technische gegevens over de werking van de advertentiedienst.

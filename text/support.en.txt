@@ -14,9 +14,9 @@ Purchases are made through Apple, so refunds are handled by Apple at [reportapro
 ? Will my progress move to a new iPhone?
 Yes, if you sign in with Apple on both. Your progress is saved in your own iCloud. If you don't see it, check that iCloud Drive is on in iPhone Settings and that both phones use the same Apple Account. Your settings and avatar photo are not in this copy; they come along only if you move the whole iPhone or restore it from your own backup.
 ? Why do I see ads, and how do I turn them off?
-Short ads between games keep Cardsville free. There are none in the first 3 days, and none with Plus, including the whole free week.
+Short ads between games, or when you leave a paused game, keep Cardsville free. There are none in the first 3 days, and none with Plus, including the whole free week.
 ? Do I have to pay after the free week?
-No. Cancel at least 24 hours before it ends and you pay nothing. All 3 games, the lessons, the coach in training and the whole Journey stay free. Without Plus there are short ads between games and some extras are limited, for example repeating a deal and full hand reviews. If you don't cancel, the yearly subscription begins.
+No. Cancel at least 24 hours before it ends and you pay nothing. All 3 games, the lessons, the coach in training and the whole Journey stay free. Without Plus there are short ads between games and some extras are limited, for example repeating a deal and full hand reviews. If you don't cancel, the subscription you chose begins.
 ? Where is my data?
 On your iPhone and, if you sign in, in your own iCloud. We have no servers and can't see it. The game shows this in **Settings → Your data → Where your data is**.
 ? Are my opponents real people?

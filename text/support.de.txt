@@ -14,9 +14,9 @@ Käufe laufen über Apple, daher bearbeitet Apple Erstattungen unter [reportapro
 ? Kommt mein Fortschritt auf ein neues iPhone mit?
 Ja, wenn Sie sich auf beiden mit Apple anmelden. Ihr Fortschritt wird in Ihrer eigenen iCloud gesichert. Fehlt er, prüfen Sie, ob iCloud Drive in den iPhone-Einstellungen aktiv ist und beide Telefone denselben Apple Account nutzen. Einstellungen und Avatarfoto sind nicht in dieser Kopie; sie kommen nur mit, wenn Sie das ganze iPhone übertragen oder aus Ihrem eigenen Backup wiederherstellen.
 ? Warum sehe ich Werbung, und wie schalte ich sie ab?
-Kurze Werbung zwischen den Partien hält Cardsville kostenlos. In den ersten 3 Tagen und mit Plus gibt es keine, auch nicht in der gesamten Gratiswoche.
+Kurze Werbung zwischen den Partien und beim Verlassen einer pausierten Partie hält Cardsville kostenlos. In den ersten 3 Tagen und mit Plus gibt es keine, auch nicht in der gesamten Gratiswoche.
 ? Muss ich nach der Gratiswoche zahlen?
-Nein. Kündigen Sie mindestens 24 Stunden vor dem Ende, dann zahlen Sie nichts. Alle 3 Spiele, die Lektionen, der Coach im Training und die ganze Reise bleiben kostenlos. Ohne Plus gibt es kurze Werbung zwischen den Partien, und einige Extras sind begrenzt, zum Beispiel das Wiederholen einer Runde und die volle Rundenanalyse. Kündigen Sie nicht, beginnt das Jahresabo.
+Nein. Kündigen Sie mindestens 24 Stunden vor dem Ende, dann zahlen Sie nichts. Alle 3 Spiele, die Lektionen, der Coach im Training und die ganze Reise bleiben kostenlos. Ohne Plus gibt es kurze Werbung zwischen den Partien, und einige Extras sind begrenzt, zum Beispiel das Wiederholen einer Runde und die volle Rundenanalyse. Kündigen Sie nicht, beginnt das gewählte Abo.
 ? Wo sind meine Daten?
 Auf Ihrem iPhone und, wenn Sie sich anmelden, in Ihrer eigenen iCloud. Wir haben keine Server und können sie nicht sehen. Das Spiel zeigt es unter **Einstellungen → Deine Daten → Wo deine Daten sind**.
 ? Sind meine Gegner echte Menschen?

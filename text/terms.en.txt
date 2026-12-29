@@ -18,7 +18,7 @@ Stars, awards, table looks, card backs, frames and other items are part of the g
 Plus is optional. All 3 games, the coach in training, the lessons and the whole Journey stay free. What Plus adds, for example no ads and any deal again, is shown on the Plus screen before you buy.
 - **Plans:** monthly and yearly subscriptions that renew automatically. The price in your currency is shown before you confirm.
 - **Payment** is charged to your Apple Account when you confirm the purchase, or when a free trial ends.
-- **Free trial:** new subscribers may get 7 days free with the yearly plan. Unless you cancel at least 24 hours before the trial ends, it turns into a paid yearly subscription. Apple decides who is eligible, usually once per person. The free week is the full Plus: no ads and every Plus feature on all 7 days. **You don't have to subscribe:** if you cancel, or never start the free week, you keep playing for free, with the limits of the free version and short ads between games.
+- **Free trial:** new subscribers may get 7 days free with the monthly or the yearly plan, once for both plans together. Unless you cancel at least 24 hours before the trial ends, it turns into a paid subscription of the plan you chose. Apple decides who is eligible, usually once per person. The free week is the full Plus: no ads and every Plus feature on all 7 days. **You don't have to subscribe:** if you cancel, or never start the free week, you keep playing for free, with the limits of the free version and short ads between games.
 - **Renewal:** a subscription renews for the same period unless you turn off auto-renewal at least 24 hours before the current period ends.
 - **Cancelling:** iPhone Settings → your name → Subscriptions. Plus stays on until the paid period ends. Deleting the App does not cancel a subscription.
 - **Price changes:** Apple tells you first and, where the law requires, asks for your consent.
@@ -26,7 +26,7 @@ Plus is optional. All 3 games, the coach in training, the lessons and the whole 
 ## 7. Refunds and withdrawal
 Payments and refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you live in the EU, the UK or another place with a legal right of withdrawal, you keep that right as far as your law gives it.
 ## 8. Ads
-Without Plus the App shows short ads between games after your first 3 days. The ads come from Google AdMob; see the [Privacy Policy](privacy.html). We don't control the products or sites shown in ads.
+Without Plus the App shows short ads between games, or when you leave a paused game, after your first 3 days. The ads come from Google AdMob; see the [Privacy Policy](privacy.html). We don't control the products or sites shown in ads.
 ## 9. Opponents and leagues
 In this version every opponent is a computer player, and so are the other names in the weekly leagues. They follow the same rules as you. Playing with other people is planned; joining the early access is free and doesn't guarantee a date. We will update these Terms when it arrives.
 ## 10. Fair play

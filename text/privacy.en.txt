@@ -13,7 +13,7 @@ While you are signed in, your profile, progress, collection, past games and in-a
 ## 3. Purchases
 Cardsville Plus is sold through Apple's In-App Purchase. Apple processes the payment; we never see your card or bank details. The App only receives confirmation of what was bought and whether it is active.
 ## 4. Ads when you play without Plus
-After the first 3 days the App shows short ads between games. They are served by Google AdMob, provided by Google Ireland Limited and Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, Google may collect:
+After the first 3 days the App shows short ads between games, or when you leave a paused game. They are served by Google AdMob, provided by Google Ireland Limited and Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, Google may collect:
 - device information such as model, iOS version and language, and device or advertising identifiers;
 - your IP address and the approximate location derived from it;
 - how you interact with the ads, and technical data about how the ad service works.
