@@ -1,15 +1,15 @@
 # Datenschutzerklärung
-> Zuletzt aktualisiert: 28. Dezember 2026
+> Zuletzt aktualisiert: 29. Dezember 2026
 Diese Datenschutzerklärung beschreibt, wie die App Cardsville für iPhone (die „App“), angeboten von Oleksandr Boiko, einem unabhängigen Entwickler („wir“, „uns“), mit Informationen umgeht. Oleksandr Boiko ist für diese Informationen verantwortlich (Verantwortlicher im Sinne des Datenschutzrechts).
-**Kurz gesagt:** Ihr Spiel bleibt auf Ihrem iPhone und, wenn Sie sich anmelden, in Ihrer eigenen iCloud. Wir haben keine Server, die es empfangen, wir verkaufen keine Daten und betreiben keine eigenen Analyse- oder Tracking-Werkzeuge. Der einzige Dritte, der Gerätedaten erheben kann, ist der Werbedienst Google AdMob, und nur, wenn Sie ohne bezahltes Plus spielen.
+**Kurz gesagt:** Ihr Spiel bleibt auf Ihrem iPhone und, wenn Sie sich anmelden, in Ihrer eigenen iCloud. Wir haben keine Server, die es empfangen, wir verkaufen keine Daten und betreiben keine eigenen Analyse- oder Tracking-Werkzeuge. Der einzige Dritte, der Gerätedaten erheben kann, ist der Werbedienst Google AdMob, und nur, wenn Sie ohne Plus spielen.
 ## 1. Was auf Ihrem iPhone bleibt
 - **Spielfortschritt** - Sterne, Level, Reise, Lektionen, Auszeichnungen, Ihre Sammlung, Statistik und frühere Partien.
-- **Profil** - der von Ihnen gewählte Name, Ihr Avatar, Rahmen und Farbe. Verwenden Sie ein eigenes Foto, wird es auf dem iPhone geprüft und zugeschnitten, nur dort gespeichert und nie hochgeladen, auch nicht in iCloud.
+- **Profil** - der von Ihnen gewählte Name, Ihr Avatar, Rahmen und Farbe. Verwenden Sie ein eigenes Foto, wird es auf dem iPhone geprüft und zugeschnitten und dort gespeichert. Wir erhalten es nie, und es gehört nicht zu der Kopie, die die App in Ihrer iCloud ablegt (Abschnitt 2).
 - **Einstellungen** - Sprache, Ton, Aussehen des Tisches, Coach und Erinnerungen.
-Nichts davon erhalten wir. Ihr iPhone kann die Daten der App in Ihre eigenen Geräte-Backups aufnehmen.
+Nichts davon erhalten wir. **Geräte-Backups:** Wenn Sie Ihr iPhone in iCloud oder auf einem Computer sichern, enthält dieses Backup wie bei anderen Apps auch die Daten der App, einschließlich Ihres Avatarfotos. Das Backup gehört Ihnen; wir haben keinen Zugriff darauf. So nehmen Sie die App aus iCloud-Backups heraus: iPhone-Einstellungen → Ihr Name → iCloud → Speicher → Backups → dieses iPhone, dann die App ausschalten.
 ## 2. Mit Apple anmelden und iCloud
 Die Anmeldung ist freiwillig; Sie können als Gast spielen. Wenn Sie sich mit Apple anmelden, erhält die App eine anonyme Nutzerkennung und, wenn Sie zustimmen, Ihren Namen, von dem sie den Vornamen für Ihr Profil verwendet. Nach Ihrer E-Mail-Adresse fragen wir nicht.
-Solange Sie angemeldet sind, werden Profil, Fortschritt, Sammlung, frühere Partien und Mitteilungen in der App über Apple auch in Ihren eigenen iCloud-Account kopiert, damit sie auf einem anderen iPhone wieder da sind. Wir können diese Kopie nicht öffnen. Ihre Einstellungen, eine pausierte Partie und Ihr Avatarfoto werden nicht kopiert. Um das Kopieren zu beenden, melden Sie sich unter Einstellungen → Deine Daten → Abmelden ab.
+Solange Sie angemeldet sind, werden Profil, Fortschritt, Sammlung, frühere Partien und Mitteilungen in der App über Apple auch in Ihren eigenen iCloud-Account kopiert, damit sie auf einem anderen iPhone wieder da sind. Wir können diese Kopie nicht öffnen. Ihre Einstellungen, eine pausierte Partie und Ihr Avatarfoto werden nicht kopiert. Um das Kopieren zu beenden, melden Sie sich unter Einstellungen → Deine Daten → Abmelden ab. Ist iCloud auf Ihrem iPhone ausgeschaltet, wird keine Kopie angelegt. Spielen Sie als Gast, gibt es ebenfalls keine Kopie, und mit der App wird auch Ihr Fortschritt gelöscht.
 ## 3. Käufe
 Cardsville Plus wird über die In-App-Käufe von Apple verkauft. Apple wickelt die Zahlung ab; wir sehen niemals Ihre Karten- oder Bankdaten. Die App erhält nur die Bestätigung, was gekauft wurde und ob es aktiv ist.
 ## 4. Werbung, wenn Sie ohne Plus spielen
@@ -20,12 +20,12 @@ Nach den ersten 3 Tagen zeigt die App kurze Werbung zwischen den Partien. Sie ko
 Was Sie wählen können:
 - Die Werbekennung (IDFA) wird nur verwendet, wenn Sie Tracking erlauben, sobald iOS fragt. Lehnen Sie ab, erscheint weiter Werbung, aber weniger passende. Sie können das in den iPhone-Einstellungen → Datenschutz & Sicherheit → Tracking ändern.
 - Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt die Einwilligungsabfrage von Google nach Ihrer Wahl, bevor Werbung angefordert wird. Sie können sie später unter Einstellungen → Werbeauswahl ändern.
-- Mit bezahltem Cardsville Plus gibt es keine Werbung, und die App fordert keine an. In der Gratiswoche gilt das für Tag 1-3.
+- Mit Cardsville Plus gibt es keine Werbung, und die App fordert keine an. Das gilt auch an allen 7 Tagen der Gratiswoche.
 Wie Google Daten verwendet, steht unter [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 ## 5. Erinnerungen
 Wenn Sie Mitteilungen erlauben, plant die App Erinnerungen auf Ihrem iPhone, etwa zu einer pausierten Partie oder einem neuen Gast der Woche. An uns wird nichts gesendet. Sie können sie unter Einstellungen → Erinnerungen oder in den iPhone-Einstellungen ausschalten.
 ## 6. Kamera und Fotos
-Die App nutzt Kamera oder Fotomediathek nur, wenn Sie ein Foto für Ihren Avatar wählen. Es wird nur das gewählte Bild verwendet, und es bleibt auf Ihrem iPhone.
+Die App nutzt Kamera oder Fotomediathek nur, wenn Sie ein Foto für Ihren Avatar wählen. Es wird nur das gewählte Bild verwendet. Es wird auf Ihrem iPhone gespeichert, wir erhalten es nie, und niemand sonst sieht es. Es kann in Ihrem eigenen Geräte-Backup enthalten sein (Abschnitt 1). Um es zu entfernen, wählen Sie einen anderen Avatar oder löschen Sie Ihre Daten in der App.
 ## 7. E-Mails an den Support
 Wenn Sie uns schreiben, erhalten wir Ihre E-Mail-Adresse und das, was Sie senden. Wir verwenden es nur, um Ihnen zu antworten, und bewahren es höchstens 24 Monate auf.
 ## 8. Warum Informationen verwendet werden (Rechtsgrundlagen)

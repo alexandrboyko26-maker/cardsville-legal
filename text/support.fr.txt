@@ -12,11 +12,15 @@ Ouvrez **Réglages → Restaurer les achats** dans le jeu, avec le compte Apple 
 ? Comment obtenir un remboursement ?
 Les achats passent par Apple, qui gère donc les remboursements sur [reportaproblem.apple.com](https://reportaproblem.apple.com).
 ? Mes progrès suivront-ils sur un nouvel iPhone ?
-Oui, si vous vous connectez avec Apple sur les deux. Vos progrès sont enregistrés dans votre propre iCloud. Si vous ne les voyez pas, vérifiez qu'iCloud Drive est activé dans les Réglages de l'iPhone et que les deux téléphones utilisent le même compte Apple. La photo de votre avatar et vos réglages restent sur l'ancien téléphone.
+Oui, si vous vous connectez avec Apple sur les deux. Vos progrès sont enregistrés dans votre propre iCloud. Si vous ne les voyez pas, vérifiez qu'iCloud Drive est activé dans les Réglages de l'iPhone et que les deux téléphones utilisent le même compte Apple. Vos réglages et la photo de votre avatar ne sont pas dans cette copie ; ils ne suivent que si vous transférez tout l'iPhone ou le restaurez depuis votre propre sauvegarde.
 ? Pourquoi y a-t-il des pubs, et comment les supprimer ?
-De courtes pubs entre les parties gardent Cardsville gratuit. Il n'y en a pas les 3 premiers jours, ni avec Plus payé. Pendant la semaine gratuite de la formule annuelle, il y en a aussi les jours 4-7.
+De courtes pubs entre les parties gardent Cardsville gratuit. Il n'y en a pas les 3 premiers jours, ni avec Plus, y compris pendant toute la semaine gratuite.
+? Dois-je payer après la semaine gratuite ?
+Non. Résiliez au moins 24 heures avant la fin et vous ne payez rien. Les 3 jeux, les leçons, le coach à l'entraînement et tout le Voyage restent gratuits. Sans Plus, il y a de courtes pubs entre les parties et certains extras sont limités, par exemple rejouer une donne et l'analyse complète des donnes. Si vous ne résiliez pas, l'abonnement annuel commence.
+? Où sont mes données ?
+Sur votre iPhone et, si vous vous connectez, dans votre propre iCloud. Nous n'avons pas de serveurs et ne pouvons pas les voir. Le jeu l'explique dans **Réglages → Tes données → Où sont tes données**.
 ? Mes adversaires sont-ils de vraies personnes ?
-Pas encore. Dans cette version, tous les adversaires sont joués par l'ordinateur. Des tables avec de vrais joueurs sont en préparation - rejoignez l'accès anticipé dans l'onglet Jouer.
+Pas encore. Dans cette version, tous les adversaires sont joués par l'ordinateur. Des tables avec de vrais joueurs sont en préparation - rejoignez l'accès anticipé dans l'onglet Jouer. L'inscription ne nous envoie rien et ne coûte rien, et nous ne promettons pas de date.
 ? Puis-je acheter des étoiles ?
 Non. Les étoiles se gagnent uniquement en jouant.
 ? Comment supprimer mon compte ?

@@ -1,15 +1,15 @@
 # Privacy Policy
-> Last updated: 28 December 2026
+> Last updated: 29 December 2026
 This Privacy Policy explains how the Cardsville app for iPhone (the “App”), provided by Oleksandr Boiko, an independent developer (“we”, “us”), handles information. Oleksandr Boiko is responsible for this information (the data controller).
-**The short version:** your game lives on your iPhone and, if you sign in, in your own iCloud. We have no servers that receive it, we don't sell data and we don't run analytics or tracking tools of our own. The only third party that may collect device data is the advertising service Google AdMob, and only if you play without a paid Plus plan.
+**The short version:** your game lives on your iPhone and, if you sign in, in your own iCloud. We have no servers that receive it, we don't sell data and we don't run analytics or tracking tools of our own. The only third party that may collect device data is the advertising service Google AdMob, and only if you play without Plus.
 ## 1. What stays on your iPhone
 - **Game progress** - stars, level, Journey, lessons, awards, your collection, statistics and past games.
-- **Profile** - the name you choose, your avatar, frame and colour. If you use your own photo, it is checked and cropped on the iPhone, kept only there and never uploaded, not even to iCloud.
+- **Profile** - the name you choose, your avatar, frame and colour. If you use your own photo, it is checked and cropped on the iPhone and stored there. We never receive it and it is not part of the copy the App keeps in your iCloud (section 2).
 - **Settings** - language, sound, table look, coach and reminders.
-We don't receive any of this. Your iPhone may include the App's data in your own device backups.
+We don't receive any of this. **Device backups:** if you back up your iPhone to iCloud or to a computer, that backup contains the App's data as it does for other apps, your avatar photo included. The backup belongs to you; we have no access to it. To leave the App out of iCloud backups: iPhone Settings → your name → iCloud → Storage → Backups → this iPhone, then turn the App off.
 ## 2. Sign in with Apple and iCloud
 Signing in is optional; you can play as a guest. If you sign in with Apple, the App receives an anonymous user identifier and, if you agree, your name, from which it uses the first name for your profile. We don't ask for your email address.
-While you are signed in, your profile, progress, collection, past games and in-app messages are also copied to your own iCloud account through Apple, so that they come back on another iPhone. We can't open this copy. Your settings, a paused game and your avatar photo are not copied. To stop copying, sign out in Settings → Your data → Sign out.
+While you are signed in, your profile, progress, collection, past games and in-app messages are also copied to your own iCloud account through Apple, so that they come back on another iPhone. We can't open this copy. Your settings, a paused game and your avatar photo are not copied. To stop copying, sign out in Settings → Your data → Sign out. If iCloud is turned off on your iPhone, no copy is made. If you play as a guest, there is no such copy either, and deleting the App deletes your progress.
 ## 3. Purchases
 Cardsville Plus is sold through Apple's In-App Purchase. Apple processes the payment; we never see your card or bank details. The App only receives confirmation of what was bought and whether it is active.
 ## 4. Ads when you play without Plus
@@ -20,12 +20,12 @@ After the first 3 days the App shows short ads between games. They are served by
 What you can choose:
 - The advertising identifier (IDFA) is used only if you allow tracking when iOS asks. If you decline, ads still show but are less relevant. You can change this in iPhone Settings → Privacy & Security → Tracking.
 - In the European Economic Area, the UK and Switzerland, Google's consent message asks for your choice before any ad is requested. You can change it later in Settings → Ad choices.
-- With a paid Cardsville Plus plan there are no ads, and the App requests none. In the free week this is true for days 1-3.
+- With Cardsville Plus there are no ads, and the App requests none. This is also true for all 7 days of the free week.
 How Google uses data is explained at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 ## 5. Reminders
 If you allow notifications, the App schedules reminders on your iPhone, for example about a paused game or a new guest of the week. Nothing is sent to us. You can turn them off in Settings → Reminders or in iPhone Settings.
 ## 6. Camera and photos
-The App uses the camera or photo library only when you choose a photo for your avatar. Only the picture you pick is used, and it stays on your iPhone.
+The App uses the camera or photo library only when you choose a photo for your avatar. Only the picture you pick is used. It is stored on your iPhone, we never receive it, and it is not shown to anyone else. It can be in your own device backup (section 1). To remove it, choose another avatar or delete your data in the App.
 ## 7. Support emails
 If you write to us, we receive your email address and what you send. We use it only to answer you and keep it no longer than 24 months.
 ## 8. Why information is used (legal bases)

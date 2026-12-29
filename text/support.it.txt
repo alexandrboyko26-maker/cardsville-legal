@@ -12,11 +12,15 @@ Apri **Impostazioni → Ripristina acquisti** nel gioco, con lo stesso Account A
 ? Come ottengo un rimborso?
 Gli acquisti passano da Apple, che gestisce quindi i rimborsi su [reportaproblem.apple.com](https://reportaproblem.apple.com).
 ? I miei progressi passeranno su un nuovo iPhone?
-Sì, se accedi con Apple su entrambi. I progressi sono salvati nel tuo iCloud. Se non li vedi, controlla che iCloud Drive sia attivo nelle Impostazioni di iPhone e che i due telefoni usino lo stesso Account Apple. La foto dell'avatar e le impostazioni restano sul vecchio telefono.
+Sì, se accedi con Apple su entrambi. I progressi sono salvati nel tuo iCloud. Se non li vedi, controlla che iCloud Drive sia attivo nelle Impostazioni di iPhone e che i due telefoni usino lo stesso Account Apple. Le impostazioni e la foto dell'avatar non sono in questa copia; ti seguono solo se trasferisci tutto l'iPhone o lo ripristini dal tuo backup.
 ? Perché vedo la pubblicità, e come la tolgo?
-Brevi pubblicità tra le partite mantengono Cardsville gratis. Non ce ne sono nei primi 3 giorni, né con Plus a pagamento. Nella settimana gratis del piano annuale ci sono anche nei giorni 4-7.
+Brevi pubblicità tra le partite mantengono Cardsville gratis. Non ce ne sono nei primi 3 giorni, né con Plus, compresa tutta la settimana gratis.
+? Devo pagare dopo la settimana gratis?
+No. Disdici almeno 24 ore prima della fine e non paghi nulla. Tutti e 3 i giochi, le lezioni, il coach in allenamento e tutto il Viaggio restano gratis. Senza Plus ci sono brevi pubblicità tra le partite e alcuni extra sono limitati, per esempio rigiocare una mano e l'analisi completa delle mani. Se non disdici, inizia l'abbonamento annuale.
+? Dove sono i miei dati?
+Sul tuo iPhone e, se accedi, nel tuo iCloud. Non abbiamo server e non possiamo vederli. Il gioco lo mostra in **Impostazioni → I tuoi dati → Dove sono i tuoi dati**.
 ? I miei avversari sono persone vere?
-Non ancora. In questa versione tutti gli avversari sono giocati dal computer. Stiamo preparando tavoli con persone vere - entra nell'accesso anticipato nella scheda Gioca.
+Non ancora. In questa versione tutti gli avversari sono giocati dal computer. Stiamo preparando tavoli con persone vere - entra nell'accesso anticipato nella scheda Gioca. Iscriversi non ci invia nulla e non costa nulla, e non promettiamo una data.
 ? Posso comprare le stelle?
 No. Le stelle si guadagnano solo giocando.
 ? Come elimino il mio account?

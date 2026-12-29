@@ -1,15 +1,15 @@
 # Informativa sulla privacy
-> Ultimo aggiornamento: 28 dicembre 2026
+> Ultimo aggiornamento: 29 dicembre 2026
 Questa informativa spiega come l'app Cardsville per iPhone (l'“App”), offerta da Oleksandr Boiko, sviluppatore indipendente (“noi”), tratta le informazioni. Oleksandr Boiko è responsabile di queste informazioni (titolare del trattamento).
-**In breve:** il tuo gioco resta sul tuo iPhone e, se accedi, nel tuo iCloud personale. Non abbiamo server che lo ricevano, non vendiamo dati e non usiamo strumenti nostri di analisi o tracciamento. L'unico terzo che può raccogliere dati del dispositivo è il servizio pubblicitario Google AdMob, e solo se giochi senza un piano Plus a pagamento.
+**In breve:** il tuo gioco resta sul tuo iPhone e, se accedi, nel tuo iCloud personale. Non abbiamo server che lo ricevano, non vendiamo dati e non usiamo strumenti nostri di analisi o tracciamento. L'unico terzo che può raccogliere dati del dispositivo è il servizio pubblicitario Google AdMob, e solo se giochi senza Plus.
 ## 1. Cosa resta sul tuo iPhone
 - **Progressi di gioco** - stelle, livello, Viaggio, lezioni, premi, la tua collezione, statistiche e partite passate.
-- **Profilo** - il nome che scegli, il tuo avatar, la cornice e il colore. Se usi una tua foto, viene controllata e ritagliata sull'iPhone, conservata solo lì e mai caricata, nemmeno su iCloud.
+- **Profilo** - il nome che scegli, il tuo avatar, la cornice e il colore. Se usi una tua foto, viene controllata e ritagliata sull'iPhone e conservata lì. Noi non la riceviamo mai, e non fa parte della copia che l'App tiene nel tuo iCloud (sezione 2).
 - **Impostazioni** - lingua, suoni, aspetto del tavolo, coach e promemoria.
-Non riceviamo nulla di tutto questo. Il tuo iPhone può includere i dati dell'App nei tuoi backup.
+Non riceviamo nulla di tutto questo. **Backup del dispositivo:** se fai il backup dell'iPhone su iCloud o su un computer, quel backup contiene i dati dell'App, come per le altre app, compresa la foto dell'avatar. Il backup è tuo; noi non vi abbiamo accesso. Per escludere l'App dai backup di iCloud: Impostazioni di iPhone → il tuo nome → iCloud → Spazio → Backup → questo iPhone, poi disattiva l'App.
 ## 2. Accedi con Apple e iCloud
 L'accesso è facoltativo; puoi giocare come ospite. Se accedi con Apple, l'App riceve un identificativo utente anonimo e, se acconsenti, il tuo nome completo, di cui usa il nome per il profilo. Non chiediamo il tuo indirizzo email.
-Finché hai effettuato l'accesso, profilo, progressi, collezione, partite passate e messaggi dell'App vengono copiati tramite Apple anche nel tuo account iCloud, così li ritrovi su un altro iPhone. Noi non possiamo aprire questa copia. Impostazioni, partita in pausa e foto dell'avatar non vengono copiate. Per interrompere la copia, esci da Impostazioni → I tuoi dati → Esci.
+Finché hai effettuato l'accesso, profilo, progressi, collezione, partite passate e messaggi dell'App vengono copiati tramite Apple anche nel tuo account iCloud, così li ritrovi su un altro iPhone. Noi non possiamo aprire questa copia. Impostazioni, partita in pausa e foto dell'avatar non vengono copiate. Per interrompere la copia, esci da Impostazioni → I tuoi dati → Esci. Se iCloud è disattivato sul tuo iPhone, non viene fatta alcuna copia. Anche se giochi come ospite non c'è copia, ed eliminando l'App elimini i progressi.
 ## 3. Acquisti
 Cardsville Plus si vende tramite gli acquisti in-app di Apple. Apple gestisce il pagamento; noi non vediamo mai i dati della tua carta o della tua banca. L'App riceve solo la conferma di cosa è stato acquistato e se è attivo.
 ## 4. Pubblicità se giochi senza Plus
@@ -20,12 +20,12 @@ Dopo i primi 3 giorni l'App mostra brevi pubblicità tra le partite. Sono fornit
 Cosa puoi scegliere:
 - L'identificativo pubblicitario (IDFA) si usa solo se consenti il tracciamento quando iOS lo chiede. Se rifiuti, le pubblicità restano ma sono meno pertinenti. Puoi cambiare idea in Impostazioni di iPhone → Privacy e sicurezza → Tracciamento.
 - Nello Spazio economico europeo, nel Regno Unito e in Svizzera, il messaggio di consenso di Google ti chiede una scelta prima di richiedere qualsiasi pubblicità. Puoi modificarla in seguito in Impostazioni → Scelte sulla pubblicità.
-- Con un piano Cardsville Plus a pagamento non ci sono pubblicità, e l'App non ne richiede. Nella settimana gratis vale per i giorni 1-3.
+- Con Cardsville Plus non ci sono pubblicità e l'App non ne richiede. Vale anche per tutti i 7 giorni della settimana gratis.
 Come Google usa i dati è spiegato su [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 ## 5. Promemoria
 Se consenti le notifiche, l'App programma promemoria sul tuo iPhone, per esempio su una partita in pausa o un nuovo ospite della settimana. A noi non viene inviato nulla. Puoi disattivarli in Impostazioni → Promemoria o nelle Impostazioni di iPhone.
 ## 6. Fotocamera e foto
-L'App usa la fotocamera o la libreria foto solo quando scegli una foto per il tuo avatar. Viene usata solo l'immagine che scegli, e resta sul tuo iPhone.
+L'App usa la fotocamera o la libreria foto solo quando scegli una foto per il tuo avatar. Viene usata solo l'immagine che scegli. È conservata sul tuo iPhone, noi non la riceviamo mai e nessun altro la vede. Può trovarsi nel tuo backup del dispositivo (sezione 1). Per toglierla, scegli un altro avatar o elimina i tuoi dati nell'App.
 ## 7. Email all'assistenza
 Se ci scrivi, riceviamo il tuo indirizzo email e quello che invii. Lo usiamo solo per risponderti e lo conserviamo per non più di 24 mesi.
 ## 8. Perché si usano le informazioni (basi giuridiche)

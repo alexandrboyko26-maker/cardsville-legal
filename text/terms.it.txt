@@ -1,5 +1,5 @@
 # Termini di utilizzo
-> Ultimo aggiornamento: 28 dicembre 2026
+> Ultimo aggiornamento: 29 dicembre 2026
 Questi termini di utilizzo (i “Termini”) si applicano all'app Cardsville per iPhone (l'“App”), offerta da Oleksandr Boiko, sviluppatore indipendente (“noi”). Usando l'App accetti questi Termini e il [contratto di licenza standard di Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), anch'esso applicabile. Se non sei d'accordo, ti preghiamo di non usare l'App.
 ## 1. Cos'è l'App
 Cardsville è un gioco di carte per divertirsi e imparare: Hearts, Spades ed Euchre contro avversari giocati dal computer. Non ci sono scommesse, monete né premi di valore reale, e nulla nell'App si può convertire in denaro.
@@ -18,7 +18,7 @@ Stelle, premi, tavoli, dorsi, cornici e altri oggetti fanno parte del gioco e no
 Plus è facoltativo. Tutti e 3 i giochi, il coach in allenamento, le lezioni e tutto il Viaggio restano gratis. Ciò che Plus aggiunge, per esempio niente pubblicità e la possibilità di rigiocare ogni mano, è indicato nella schermata Plus prima dell'acquisto.
 - **Piani:** abbonamenti mensile e annuale con rinnovo automatico. Il prezzo nella tua valuta è mostrato prima della conferma.
 - **Il pagamento** viene addebitato sul tuo Account Apple alla conferma dell'acquisto o al termine di una prova gratuita.
-- **Prova gratuita:** i nuovi abbonati possono avere 7 giorni gratis con il piano annuale. Se non disdici almeno 24 ore prima della fine, la prova diventa un abbonamento annuale a pagamento. Apple decide chi ne ha diritto, di solito una volta a persona. Nella settimana gratis l'App non mostra pubblicità nei giorni 1-3 e mostra brevi pubblicità tra le partite nei giorni 4-7; tutto il resto di Plus funziona per l'intera settimana. Quando inizia il periodo pagato, non ci sono pubblicità.
+- **Prova gratuita:** i nuovi abbonati possono avere 7 giorni gratis con il piano annuale. Se non disdici almeno 24 ore prima della fine, la prova diventa un abbonamento annuale a pagamento. Apple decide chi ne ha diritto, di solito una volta a persona. La settimana gratis è Plus al completo: niente pubblicità e tutte le funzioni Plus per tutti i 7 giorni. **Non sei obbligato ad abbonarti:** se disdici, o se non inizi mai la settimana gratis, continui a giocare gratis, con i limiti della versione gratuita e brevi pubblicità tra le partite.
 - **Rinnovo:** un abbonamento si rinnova per lo stesso periodo, a meno che tu non disattivi il rinnovo automatico almeno 24 ore prima della fine del periodo in corso.
 - **Disdetta:** Impostazioni di iPhone → il tuo nome → Abbonamenti. Plus resta attivo fino alla fine del periodo pagato. Eliminare l'App non disdice un abbonamento.
 - **Variazioni di prezzo:** Apple ti avvisa prima e, dove la legge lo richiede, chiede il tuo consenso.
@@ -26,7 +26,7 @@ Plus è facoltativo. Tutti e 3 i giochi, il coach in allenamento, le lezioni e t
 ## 7. Rimborsi e recesso
 Pagamenti e rimborsi sono gestiti da Apple su [reportaproblem.apple.com](https://reportaproblem.apple.com). Se vivi nell'UE, nel Regno Unito o in un altro luogo con un diritto legale di recesso, conservi tale diritto nella misura prevista dalla tua legge.
 ## 8. Pubblicità
-Senza un piano Plus a pagamento, anche nei giorni 4-7 della settimana gratis, l'App mostra brevi pubblicità tra le partite dopo i primi 3 giorni. Provengono da Google AdMob; vedi l'[informativa sulla privacy](privacy.html). Non controlliamo i prodotti o i siti mostrati nelle pubblicità.
+Senza Plus l'App mostra brevi pubblicità tra le partite dopo i primi 3 giorni. Provengono da Google AdMob; vedi l'[informativa sulla privacy](privacy.html). Non controlliamo i prodotti o i siti mostrati nelle pubblicità.
 ## 9. Avversari e leghe
 In questa versione ogni avversario è giocato dal computer, così come gli altri nomi nelle leghe settimanali. Seguono le tue stesse regole. Il gioco con altre persone è previsto; entrare nell'accesso anticipato è gratis e non garantisce una data. Aggiorneremo questi Termini quando arriverà.
 ## 10. Gioco leale
