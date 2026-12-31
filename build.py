@@ -79,5 +79,7 @@ def page(name, title, desc, parts):
 ''')
 for p, t in TITLES.items():
     page(f"{p}.html", f"Cardsville - {t}", f"{t} for the Cardsville card game.", {l: body((R / f"text/{p}.{l}.txt").read_text()) for l in LANGS})
+# opened from Settings in the app; not on the start page
+page("report.html", "Cardsville - Report an ad", "Report an ad seen in the Cardsville card game.", {l: body((R / f"text/report.{l}.txt").read_text()) for l in LANGS})
 page("index.html", "Cardsville", "Cardsville: Hearts, Spades and Euchre. Privacy policy, terms of use and support.",
      {l: f"<h1>{h}</h1>\n<p class=\"meta\">{m}</p>\n<div class=\"links\">" + "".join(f'<a href="{p}.html">{t}</a>' for p, t in zip(TITLES, n)) + "</div>" for l, (h, m, n) in HOME.items()})

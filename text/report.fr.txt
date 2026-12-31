@@ -1,0 +1,12 @@
+# Signaler une pub
+> Nous répondons en général sous 1 à 2 jours.
+== Ce qu'il faut indiquer
+Une pub choquante, trompeuse ou inadaptée aux enfants ? Dites-le-nous et nous la bloquerons.
+- Ce que la pub présentait : l'appli, la marque ou le produit
+- Ce qui n'allait pas
+- Quand vous l'avez vue, et dans quel pays
+- Une capture d'écran aide beaucoup, si vous en avez une
+!! Nous écrire | mailto:boiko.cooperation@gmail.com?subject=Cardsville%20-%20Signaler%20une%20pub&amp;body=Ce%20que%20la%20pub%20pr%C3%A9sentait%20%3A%0A%0ACe%20qui%20n%27allait%20pas%20%3A%0A%0AQuand%20et%20dans%20quel%20pays%20%3A%0A
+Ou directement : [boiko.cooperation@gmail.com](mailto:boiko.cooperation@gmail.com)
+== Pourquoi ai-je vu cette pub ?
+Les pubs de Cardsville viennent de Google. La petite icône dans le coin d'une pub explique pourquoi elle vous a été montrée et permet aussi de la signaler à Google.
