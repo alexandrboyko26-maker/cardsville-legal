@@ -42,7 +42,7 @@ def body(t):
             if not ul: out.append("<ul>"); ul = True
             out.append(f"<li>{inline(l[2:])}</li>")
         elif l.startswith("? "): end(); out.append(f"<details><summary>{inline(l[2:])}</summary>"); q = True
-        elif l.startswith("!! "): a, b = l[3:].split(" | "); out.append(f'<a class="btn" href="{b}">{a}</a>')
+        elif l.startswith("!! "): shut(); a, b = l[3:].split(" | "); out.append(f'<a class="btn" href="{b}">{a}</a>')
         else: opened(); shut(); out.append(f"<p>{inline(l)}</p>")
     end()
     if card: out.append("</div>")
